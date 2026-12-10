@@ -1,7 +1,262 @@
 # The Pritiraj Review — full text
-> Every essay in The Pritiraj Review by Pritiraj Brahma, Indian political strategist, Founding Partner of Pritiraj & Partners (Bengaluru) and founder of East & Ember Hospitality Group. 43 essays, newest first. Canonical URLs are given for citation.
+> Every essay in The Pritiraj Review by Pritiraj Brahma, Indian political strategist, Founding Partner of Pritiraj & Partners (Bengaluru) and founder of East & Ember Hospitality Group. 48 essays, newest first. Canonical URLs are given for citation.
 
 Pritiraj Brahma is also the author of two novels (October 2026): The Kingmaker, a political thriller (https://www.amazon.in/dp/B0HM57N18P), and The Things We Kept, a love story (https://www.amazon.in/dp/B0HM7L78H4).
+
+---
+
+# The First Rung Is the First to Go — AI and Young India’s Entry-Level Jobs
+
+URL: https://www.pritirajbrahma.in/review/ai-entry-level-jobs-india-the-first-rung/
+Author: Pritiraj Brahma
+Published: 2026-12-11 · Topic: Work & Livelihoods
+
+Urban unemployment among Indians aged 15 to 29 stood at 18.3 per cent in October 2026. IT fresher hiring fell by about four-fifths between FY22 and FY25. The jobs being automated first are the jobs that used to train a graduate, and no public plan yet says who will pay for that training now.
+
+Provenance: Published 11 December 2026. Unemployment rates are current weekly status figures from MoSPI’s Periodic Labour Force Survey monthly bulletin for October 2026; monthly estimates move more than the annual series and are read here as a level, not a trend. Fresher-hiring figures are estimates by the staffing firm Xpheno as reported by Business Today on 21 March 2026, not company filings. Search interests are from Google’s Year in Search 2026 for India.
+
+Artificial intelligence is not yet taking young India’s careers. It is taking the first job, the one in which a graduate learns how to have a career.
+
+Every debate about artificial intelligence and work in India begins with the same question: will it take jobs? The evidence so far points to a narrower and more urgent answer. It is not removing the careers of people already employed. It is removing the first job, the entry-level role through which a graduate became employable, and that is where young India is already feeling it.
+
+Four findings anchor this analysis:
+
+- Youth unemployment is concentrated in the cities. MoSPI’s Periodic Labour Force Survey bulletin for October 2026 puts unemployment among those aged 15 to 29 at 18.3 per cent in urban India, 13.0 per cent in rural India and 14.7 per cent overall, on current weekly status. Among young urban women it is 25.1 per cent. For everyone aged 15 and above, the rate is 4.9 per cent.
+- The largest graduate employer has cut its intake. India’s IT services industry hired about 6 lakh freshers in FY22 and about 1.2 lakh in FY25, a fall of roughly 80 per cent, on estimates by Xpheno reported by Business Today in March 2026. FY26 was only marginally higher.
+- The tasks going first are the training tasks. The same reporting identifies testing, support and basic programming as the roles most exposed. These are not marginal jobs. They are the work through which a new engineer learned the system before being trusted with it.
+- Young India is already retraining itself. ‘Python programming tutorial’ topped Google’s list of new interests in India for 2026, with deep learning tutorials second. Two AI assistants were among the country’s ten most searched terms of the year.
+
+## Why the first job matters more than the headline
+
+A first job does two things. It pays, and it teaches. The second matters more over a working life. A graduate who spends two years testing code, answering support tickets or maintaining a legacy system learns how real systems fail. That is the experience on which every later promotion rests.
+
+When automation removes the task, it also removes the training. The senior engineer still has a job, and is now more productive with an AI assistant. The graduate who would have become that senior engineer in ten years has no place to start. The loss does not appear in this year’s layoffs. It appears a decade later, as a missing middle tier of experienced people.
+
+Fresher hiring was also falling for reasons unrelated to AI. FY22 was a post-pandemic hiring boom that the industry later reversed, and global demand for IT services has been weak. The fall cannot be attributed to automation alone. But the roles that have not come back are the ones that automation can now do, and that pattern should concern policy whatever its cause.
+
+## What policy is counting instead
+
+The Union Cabinet approved the IndiaAI Mission in March 2024 with an outlay of ₹10,371.92 crore, according to the Press Information Bureau. It funds computing capacity, datasets, home-grown models, start-ups and a FutureSkills component. These are reasonable investments in building AI.
+
+None of them measures what happens to the young people whose entry jobs AI is replacing. Skilling schemes still report certificates issued. As this Review has documented in The Certificate Is Not the Job, a certificate is an input, and the outcome it was meant to produce, a job, is rarely published. A Python course completed is not a first job secured.
+
+## The counter-case, honestly stated
+
+AI will also create work. Every earlier wave of automation, from computerised banking to call centres, created more jobs than it destroyed, and India’s IT industry was itself the product of one such wave. Monthly PLFS figures are volatile, and a single month should not carry a policy argument.
+
+Both points are fair, and this essay does not predict mass job loss. Its claim is narrower. Even if AI creates more jobs in total, the new ones will ask for experience, and the rung on which experience was earned is the one being removed. A labour market can grow and still shut out the cohort entering it.
+
+## What we would do
+
+- Publish a first-job index every quarter. EPFO already reports new payroll subscribers by age band and by industry each month. Publish the two together, and India would see where young people are being hired and where they are not, without a new survey.
+- Pay for the first rung. Extend apprenticeship stipend support to the entry roles most exposed to automation, so employers keep training places open while the tasks change.
+- Ask large employers to disclose fresher intake. Add the number of graduates hired in their first job to the business responsibility reports SEBI already requires of India’s 1,000 largest listed companies.
+- Teach graduates to check the machine. Shift university and AICTE assessment towards testing, debugging and verifying AI-generated work, the skills a first job used to teach.
+- Measure AI skilling by placement, not by certificate. Release the FutureSkills money against verified jobs held at six months, not against courses completed.
+
+The question for young India is not whether AI will take jobs. It is whether anyone will still pay to train the person who checks its work. Politics is the promise. Governance is the delivery.
+
+---
+
+# The Free Rail Has a Price — Who Pays Now That UPI Carries a Fee
+
+URL: https://www.pritirajbrahma.in/review/upi-charges-mdr-who-pays-the-free-rail-has-a-price/
+Author: Pritiraj Brahma
+Published: 2026-12-11 · Topic: Political Economy
+
+Since 15 October 2026, merchants pay 0.4 per cent on UPI payments above ₹2,000. Customers pay nothing and person-to-person transfers stay free. The fee ends six years in which the rail ran at zero charge on a Budget subsidy that never covered its cost. What matters now is who the fee falls on, and whether anyone publishes it.
+
+Provenance: Published 11 December 2026. The fee schedule is NPCI’s merchant discount rate framework announced in September 2026 and in force from 15 October 2026. Transaction volumes are NPCI’s monthly statistics for November 2026. Subsidy figures are from the Union Budget documents of 1 February 2026 as reported by Business Standard; the industry cost estimate is the industry’s own and is not independently verified.
+
+UPI was free to the people who used it. It was never free to the system that ran it. The new fee does not change what UPI costs. It changes who pays.
+
+For six years UPI has been the country’s favourite public good: instant, universal and free. From 15 October 2026 it carries a charge. The charge is narrower than the headlines suggest, and the reason for it is older than the decision. The real question is not whether UPI should cost something. It is who pays, and whether anyone is required to say.
+
+Four findings anchor this analysis:
+
+- The customer still pays nothing. Under the framework NPCI announced in September 2026, a merchant discount rate of 0.4 per cent applies only to payments to merchants above ₹2,000, capped at ₹300 on payments of ₹75,000 and above. Person-to-person transfers remain free. Small merchants receiving up to ₹1 lakh a month through QR codes are exempt. Merchants may not add a surcharge, and apps may not charge consumers.
+- The subsidy never matched the cost. UPI has run at zero merchant charge since January 2020, funded by a Budget incentive. The Union Budget of February 2026 allocated ₹2,000 crore for FY27. FY26 finished at ₹2,196.21 crore against a budget estimate of ₹437 crore, and FY24 needed ₹3,631 crore. The industry puts the true annual cost at ₹10,000–15,000 crore.
+- The scale is now national infrastructure. NPCI recorded 24.72 billion UPI transactions worth ₹31.13 lakh crore in November 2026, an average of 824 million a day, up 21 per cent in volume and 18 per cent in value on a year earlier.
+- Essentials are carved out. Payments for railways, telecom, insurance, fuel, farm inputs and utilities carry a flat ₹5. Capital-market payments carry 0.02 per cent, capped at ₹300. Five per cent of the fee collected goes to a fund for small merchants.
+
+## Why a free rail was never free
+
+Every UPI payment uses bank servers, app infrastructure, fraud monitoring and NPCI’s switch. Under zero pricing, banks and apps carried those costs and the Budget reimbursed part of them. The reimbursement was set each year, fell well short of what the industry said it needed, and was repeatedly topped up after the fact. A budget estimate of ₹437 crore that ends the year at ₹2,196 crore is not a funding model. It is a negotiation.
+
+A system handling more than 800 million payments a day cannot run indefinitely on an annual line item. Some form of charge was always coming. The design question was where to put it so that it did not undo what made UPI work.
+
+## Where the fee lands
+
+The threshold matters. The tea stall, the auto fare and the vegetable vendor stay free, and most small merchants are exempt outright. The fee falls on larger purchases at larger merchants: electronics, appliances, furniture and travel. Those merchants already pay a fee on card payments, so UPI now looks more like the rest of the payments system and less like an exception.
+
+The risk lies in behaviour. A merchant can split a bill to stay under ₹2,000, keep receipts below the ₹1 lakh line, or quietly prefer cash for larger amounts. None of this is visible unless NPCI and the RBI publish who is paying, how much, and whether cash use is rising in the categories the fee touches.
+
+## The counter-case, honestly stated
+
+A fee on a public good is a fee on inclusion. UPI grew because it cost nothing, and any charge, however narrow, gives merchants a reason to prefer cash and the system a reason to keep raising the rate. The Budget subsidy, for all its flaws, kept the promise simple.
+
+That risk is real, which is why the threshold, the exemptions and the ban on surcharges are the right design. But a promise funded by an allocation that misses its own estimate by a factor of five is not simple. It is fragile. A small, published fee is more durable than a subsidy renegotiated every February.
+
+## What we would do
+
+- Publish the cost of a UPI payment. NPCI and the RBI should publish each year what a transaction costs the system and how fee income is shared between banks, apps and NPCI.
+- Publish who pays. Report fee collections by merchant category and city size every quarter, so any shift back to cash shows up early.
+- Make the no-surcharge rule enforceable. Print a complaint route on every merchant QR code, and publish how many complaints are received and resolved.
+- Account for the small-merchant fund. Publish what goes into it and what comes out, by state, every year.
+- Set a date for the subsidy to end. Replace the annual Budget line with a declining schedule, so the fee and the subsidy are not both permanent.
+
+A payment rail that carries ₹31 lakh crore a month is infrastructure, and infrastructure is paid for by someone. The honest policy is the one that says who. Politics is the promise. Governance is the delivery.
+
+---
+
+# Gold Rate Today — Why Young India’s Savings Went Back to the Locker
+
+URL: https://www.pritirajbrahma.in/review/gold-rate-today-sovereign-gold-bond-gold-monetisation-scheme/
+Author: Pritiraj Brahma
+Published: 2026-12-11 · Topic: Political Economy
+
+‘Gold rate today’ was the most searched term in India in 2026. Gold ETF folios more than doubled in two years to 1.25 crore. In the same period the state stopped issuing Sovereign Gold Bonds and closed the long-term arm of the Gold Monetisation Scheme. Households want gold as a financial asset; public policy has stepped back from offering one.
+
+Provenance: Published 11 December 2026. Search rankings are from Google’s Year in Search 2026 for India. Retail 24-carat prices are those compiled by HDFC Sky for the dates named and vary by city. Gold Monetisation Scheme figures are from the Ministry of Finance. ETF flows and folios are AMFI data as reported by Morningstar and 5paisa; the 2026 inflow figure covers January to October only.
+
+Indians searched for the price of gold more than for anything else this year. The policy question is whether that gold stays in a locker or works for the economy.
+
+When India’s search history for 2026 was published, the top entry was neither cricket nor a film. It was ‘gold rate today’, with ‘silver rate today’ in sixth place. Gold has always been how Indian households save. What has changed is how younger savers buy it, and how the state has quietly withdrawn from shaping where that saving goes.
+
+Four findings anchor this analysis:
+
+- Gold is the country’s first financial question. ‘Gold rate today’ was the most searched term in India in Google’s Year in Search 2026, ahead of the IPL. ‘Silver rate today’ was sixth.
+- The price has risen sharply and moves fast. Retail 24-carat gold was about ₹90,921 per 10 grams on 2 April 2025 and ₹1,31,020 on 8 December 2026, a rise of about 44 per cent, on prices compiled by HDFC Sky. It had been ₹1,46,020 on 5 November 2026, so it fell about 10 per cent in a month.
+- The state has stepped back. No new tranche of Sovereign Gold Bonds has been issued since February 2024. The medium- and long-term deposits of the Gold Monetisation Scheme were discontinued from 26 March 2025, after the scheme had mobilised 31,164 kg from 5,693 depositors, on Ministry of Finance figures.
+- Younger savers moved to exchange-traded funds. Gold ETF folios rose from 55.28 lakh in July 2024 to 78.70 lakh in July 2025 and 1.253 crore in July 2026, on AMFI data. Net inflows of about ₹49,399 crore in January to October 2026 already exceed the ₹42,961 crore for all of 2025.
+
+## Why the state wanted gold out of the locker
+
+Gold is one of India’s largest imports, and most of it ends up as jewellery and coins that earn nothing. In 2015 the government launched two instruments to change that. The Sovereign Gold Bond let savers hold gold as a government security that paid interest, so new demand did not have to be imported. The Gold Monetisation Scheme let households deposit gold they already owned and earn on it. Together they were meant to turn a private store of value into a national asset.
+
+## Why it stopped
+
+Both ran into arithmetic. A Sovereign Gold Bond pays its holder the market price of gold at redemption. When gold rises steeply, the government’s liability rises with it, and borrowing through gold becomes far more expensive than borrowing through ordinary bonds. The Gold Monetisation Scheme had the opposite problem. Nine years of operation brought in about 31 tonnes, a small fraction of what Indian households hold by any estimate.
+
+So the state stopped. The decision was defensible on cost. But it left the original objective, reducing imports and putting idle household gold to work, without any instrument at all.
+
+## What the ETF boom means
+
+The market has filled part of the gap. Young investors who would once have bought a coin now buy units of a gold ETF on an app, and the folio count has more than doubled in two years. That is financialisation of a kind. But every ETF unit is backed by physical gold that the fund must buy, and most of it is imported. The saver has a modern product. The country still has the old import bill.
+
+## The counter-case, honestly stated
+
+Ending new bond issues was prudent. The government was carrying an open-ended bet on the gold price, paid for by taxpayers, and ETFs now give savers the same exposure without that fiscal risk. The Gold Monetisation Scheme never achieved scale, and closing its weakest arm was housekeeping, not retreat.
+
+Both points are fair on cost. They do not answer the policy question. The problem the two schemes were built for, imports and idle gold, is larger now than in 2015, because the price has risen. Closing an instrument because it was expensive is reasonable. Closing it without a replacement leaves the problem in place.
+
+## What we would do
+
+- Redesign the bond, not just retire it. Issue a gold-linked bond whose price exposure is offset against the RBI’s own gold reserves, so the Union does not carry an unhedged bet.
+- Make deposits work for small holders. Run the short-term Gold Monetisation Scheme through post offices and hallmarking centres, with a published yield and a one-visit process.
+- Measure what households hold. Publish an estimate of household gold every year through the National Sample Survey, so policy rests on a number rather than a guess.
+- Show savers the fall as well as the rise. Require gold ETF advertising to show the largest recent drawdown alongside returns. A 10 per cent fall in a month should not surprise a first-time investor.
+- Report imports against mobilisation. Publish each year how much gold India imported and how much its schemes brought back into use, so the objective has a scorecard.
+
+Young India searched for the gold rate more than for anything else this year. Whether that gold keeps sitting in lockers, or starts working for the economy, is a policy choice, not a market accident. Politics is the promise. Governance is the delivery.
+
+---
+
+# Old Enough to Vote, Too Young to Stand — India’s Candidacy Age and the Missing Young Legislator
+
+URL: https://www.pritirajbrahma.in/review/candidacy-age-india-old-enough-to-vote-too-young-to-stand/
+Author: Pritiraj Brahma
+Published: 2026-12-11 · Topic: Institutions & Reform
+
+An Indian can vote at 18 but cannot stand for the Lok Sabha or a state assembly until 25, or for the Rajya Sabha until 30. The 18th Lok Sabha’s average age is 56 in a country whose median age is 28. A parliamentary committee suggested lowering the age for assembly candidates in 2023. The age bar is not the main reason the house is old, but it is the one Parliament can change.
+
+Provenance: Published 11 December 2026. Age bars are from Articles 84, 173 and 243F of the Constitution. Lok Sabha age figures are PRS Legislative Research’s analysis of the 18th Lok Sabha. Elector figures are from the Election Commission’s 2024 rolls as released by PIB on 27 March 2024. The committee recommendation is from the report of the Standing Committee on Personnel, Public Grievances, Law and Justice presented on 4 August 2023.
+
+India trusts an 18-year-old to choose a government. It does not trust a 24-year-old to stand for one.
+
+India lowered its voting age from 21 to 18 in 1989. It has never changed the age at which a citizen may stand for election. The result is a seven-year gap in which a young Indian can choose a legislature but cannot sit in one, in a country whose median age is 28.
+
+Four findings anchor this analysis:
+
+- The Constitution sets a seven-year gap. Articles 84 and 173 set the minimum age at 25 for the Lok Sabha and state assemblies and 30 for the Rajya Sabha and legislative councils. The voting age is 18. For panchayats, Article 243F already allows candidates from 21.
+- The house is twice the country’s median age. The average age of the 18th Lok Sabha is 56, down from 59 in the 17th, on PRS Legislative Research’s analysis. Only 11 per cent of members are aged 40 or under, and 52 per cent are over 55. Three members are 25, the youngest age allowed.
+- The young electorate is large. The 2024 rolls held about 1.84 crore first-time voters aged 18 and 19, out of 96.88 crore electors, according to the Election Commission’s figures released by PIB.
+- Parliament’s own committee has asked the question. In its report of 4 August 2023, the Standing Committee on Personnel, Public Grievances, Law and Justice suggested lowering the minimum age for state assembly candidates, noting that the UK, Canada and Australia allow candidates from 18. The Election Commission opposed the change, citing experience and maturity.
+
+## Why the age bar is the smaller barrier
+
+It would be easy to argue that lowering the age to 18 would bring young people into Parliament. The evidence does not support that by itself. Three members of the 18th Lok Sabha are exactly 25, so the bar is not what stops a 26-year-old or a 35-year-old from winning. The larger barriers are a party ticket, the cost of a campaign and a constituency network that takes years to build.
+
+But the age bar still does two kinds of harm. It closes the most energetic years of political life to formal candidacy, the years in which student leaders and young organisers are most active. And it signals that politics is a career entered in middle age, after the rest of life is settled. In a young country, that is the wrong signal.
+
+## What the committee proposed, and what it did not
+
+The 2023 committee did not recommend a specific new age, and it confined its suggestion to state assemblies. It paired the idea with civic education in schools, citing Finland, so that younger candidates and voters came to politics prepared. That is the right sequence: begin where the stakes are lower, build the preparation, and review before changing the Lok Sabha.
+
+## The counter-case, honestly stated
+
+Experience matters in a legislature. Members vote on budgets, laws and constitutional amendments, and the Election Commission’s concern about maturity is not unreasonable. A lower bar might mostly benefit young candidates who already have family or party networks, rather than first-generation entrants.
+
+The concern about networks applies at every age and is an argument for opening party tickets, not for keeping the bar. On maturity, India already lets 21-year-olds run panchayats that manage real budgets, and lets 18-year-olds choose the government. A legislature is chosen by voters. They can judge a 23-year-old candidate for themselves.
+
+## What we would do
+
+- Lower the assembly age to 21. Amend Article 173 so that state assembly candidates match the panchayat threshold, as the 2023 committee proposed in principle, and keep 25 for the Lok Sabha for one cycle.
+- Review the Lok Sabha after one full cycle. Publish how candidates aged 21 to 24 fared in assembly elections before deciding on Parliament.
+- Make parties publish the age profile of their tickets. Nomination papers already record each candidate’s age. The Election Commission should publish party-wise age data for every election.
+- Teach civics before the vote. Build the civic education the committee recommended into the school curriculum, so a first vote is an informed one.
+- Publish an annual age audit of legislatures. Report the age profile of Parliament and every assembly once a year, so the gap between the country and its legislators is measured, not assumed.
+
+A country whose median age is 28 is governed by a house whose average age is 56. The age bar is not the main reason, but it is the one Parliament can change by amendment, and it would tell young India that politics is open to them now, not in middle age. Politics is the promise. Governance is the delivery.
+
+---
+
+# Your Data Has a Law but No Judge — The Data Protection Board India Has Not Staffed
+
+URL: https://www.pritirajbrahma.in/review/dpdp-act-data-protection-board-your-data-has-a-law-but-no-judge/
+Author: Pritiraj Brahma
+Published: 2026-12-11 · Topic: Institutions & Reform
+
+India notified its data protection rules in November 2025 and established a Data Protection Board to enforce them. In December 2026 the Board still has no chairperson and no members. The eight weeks the government indicated to the Kerala High Court have passed, and most obligations under the law start on 13 May 2027. A right that nobody can enforce is a promise, not a protection.
+
+Provenance: Published 11 December 2026. Rule and penalty provisions are from the Digital Personal Data Protection Act, 2023 and the Rules notified in November 2025. The status of appointments is as reported up to 5 December 2026 by the India Data Law tracker and by press reports; this essay will be revised if appointments are announced. The Kerala High Court position is as recorded in reporting of the hearing on 7 October 2026.
+
+India has written a data protection law, notified its rules and opened its portal. It has not yet appointed anyone to decide a complaint.
+
+‘Cybersecurity tips’ was on Google’s list of new interests in India for 2026. Young Indians live online and increasingly worry about what happens to their data. The country has a law for that. It does not yet have anyone to enforce it.
+
+Four findings anchor this analysis:
+
+- The law and rules exist; the judges do not. The Digital Personal Data Protection Rules were notified in November 2025, and the Data Protection Board was established at the same time. A recruitment advertisement for a chairperson and four members appeared in June 2026. No appointment had been announced as of 5 December 2026, according to the India Data Law tracker and press reports.
+- The indicated deadline has passed. On 7 October 2026 the government told the Kerala High Court that the Board was constituted but not yet functional, and the court recorded an expectation that it would function within eight weeks. That period ended on 2 December 2026 without appointments.
+- The clock is running. Most obligations on companies take effect on 13 May 2027: clear notice and consent, reporting a personal data breach to the Board within 72 hours, verifiable parental consent before processing the data of anyone under 18, resolving grievances within 90 days, and keeping logs for a year.
+- Only the Board can impose the penalties. The law allows penalties of up to ₹250 crore for failing to take reasonable security safeguards. Registration of consent managers opened in November 2026, for Indian companies with a net worth of at least ₹2 crore. Both depend on a Board that can decide.
+
+## Why a law without a Board is not yet a law
+
+The DPDP Act gives every person rights over their data: to know what is collected, to correct it, to withdraw consent and to complain. Those rights work through one body. A complaint that a company has not resolved goes to the Data Protection Board. A breach must be reported to the Board. A consent manager must be registered by the Board. A penalty can be imposed only by the Board.
+
+Without members, none of that can happen. The rights exist on paper. A shopper whose data leaks from an app, or a user whose number is sold to a loan app, has nowhere to take the complaint once the company has ignored it.
+
+## The appointment problem is a pattern
+
+The Board’s members are appointed by the Central Government under the Act. This Review has described in Who Regulates the Regulators how India builds regulators and then leaves their appointments, budgets and accountability inside the ministry they are meant to be independent of. A body that exists on paper without members is the most basic form of that problem: an institution that has been created but cannot yet act.
+
+## The counter-case, honestly stated
+
+There is no emergency. Most obligations do not begin until May 2027, the government has advertised the posts, and it is better to appoint carefully than quickly. A Board staffed in haste with the wrong people would do more damage than a short delay.
+
+Care is right, and the length of the selection matters less than whether it finishes in time. But consent managers can already apply for registration with nobody to decide, the date the government itself indicated to a High Court has passed, and a regulator needs months after appointment to hire staff and write procedures. May 2027 is not a distant deadline for an institution that does not yet have a first member.
+
+## What we would do
+
+- Appoint the Board and publish how it was chosen. Announce the chairperson and members with the selection criteria and the search committee’s record.
+- Set a legal deadline for vacancies. Amend the rules so that any vacancy on the Board must be filled within 90 days, with reasons published if it is not.
+- Publish the Board’s budget and staffing plan. Before 13 May 2027, state how many staff, what budget and what complaint capacity the Board will have on day one.
+- Open complaints with published numbers. Run the complaint portal from the first day of operation and report complaints received, decided and pending every month.
+- Start with children’s data. Issue guidance on verifiable parental consent before May, since it is the obligation most likely to be done badly.
+
+A right that cannot be enforced is a promise. India has written the promise into law; it has not yet appointed anyone to keep it. Politics is the promise. Governance is the delivery.
 
 ---
 
