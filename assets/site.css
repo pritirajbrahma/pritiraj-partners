@@ -842,3 +842,6 @@ body::after{background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org
 .gh .ft .gita .gt-en{font-family:'Bodoni Moda',Georgia,serif;font-style:italic;font-size:15px;line-height:1.5;color:#C8C8BC}
 .gh .ft .gita cite{font-family:'Mulish',sans-serif;font-style:normal;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:#EBD49B}
 @media(max-width:560px){.gh .ft .gita blockquote{font-size:19px}.gh .ft .gita .gt-en{font-size:14px}}
+/* 2026-12-15: full-bleed closing band keeps its text inside the gold frame at every width */
+.gh main>section.corr:last-child{padding-left:max(52px,calc(50% - 430px))!important;padding-right:max(52px,calc(50% - 430px))!important}
+.gh .corr h2{text-wrap:balance;overflow-wrap:break-word}
