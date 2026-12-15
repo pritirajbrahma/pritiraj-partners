@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Sanskrit&display=swap');
 /* Pritiraj Brahma — site system (Grand House). Green #405C45, stone #F3EEE5, gold #BC7936/#C9A659. Bodoni Moda + Mulish. */
 html{-webkit-text-size-adjust:100%}body{margin:0}body.gh{min-height:100vh}
 img{max-width:100%;height:auto;display:block}
@@ -828,3 +829,16 @@ body::after{background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org
 
 .gh .nb-ab .nb-story{max-width:720px;margin:18px auto 8px;font-size:17px;line-height:1.75;hyphens:manual}
 @media(max-width:520px){.gh .nb-ab .nb-story{font-size:16px;hyphens:auto}}
+
+/* 2026-12-15: dark books band meets the investor band with no ivory gap */
+.gh main>section.nb+section.corr:last-child{margin-top:0!important}
+
+/* 2026-12-15: Bhagavad Gita 10.38 epigraph in the footer band, every page */
+.gh .ft .in{flex-direction:column;justify-content:center;align-items:center;gap:24px}
+.gh .ft .gita{margin:0;text-align:center;max-width:560px;padding-top:22px;position:relative}
+.gh .ft .gita::before{content:"";position:absolute;top:0;left:50%;width:56px;height:1px;margin-left:-28px;background:rgba(201,166,89,.55)}
+.gh .ft .gita blockquote{margin:0;font-family:'Tiro Devanagari Sanskrit','Noto Serif Devanagari','Kohinoor Devanagari',serif;font-size:21px;line-height:1.6;color:#C9A659;letter-spacing:.01em}
+.gh .ft .gita figcaption{margin-top:10px;display:flex;flex-direction:column;align-items:center;gap:8px}
+.gh .ft .gita .gt-en{font-family:'Bodoni Moda',Georgia,serif;font-style:italic;font-size:15px;line-height:1.5;color:#C8C8BC}
+.gh .ft .gita cite{font-family:'Mulish',sans-serif;font-style:normal;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:#EBD49B}
+@media(max-width:560px){.gh .ft .gita blockquote{font-size:19px}.gh .ft .gita .gt-en{font-size:14px}}
