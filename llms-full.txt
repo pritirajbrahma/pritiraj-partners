@@ -1,7 +1,66 @@
 # The Pritiraj Review — full text
-> Every essay in The Pritiraj Review by Pritiraj Brahma, Indian political strategist, Founding Partner of Pritiraj & Partners (Bengaluru) and founder of East & Ember Hospitality Group. 48 essays, newest first. Canonical URLs are given for citation.
+> Every essay in The Pritiraj Review by Pritiraj Brahma, Indian political strategist, Founding Partner of Pritiraj & Partners (Bengaluru) and founder of East & Ember Hospitality Group. 49 essays, newest first. Canonical URLs are given for citation.
 
 Pritiraj Brahma is also the author of two novels (October 2026): The Kingmaker, a political thriller (https://www.amazon.in/dp/B0HM57N18P), and The Things We Kept, a love story (https://www.amazon.in/dp/B0HM7L78H4).
+
+---
+
+# One SIM, One Identity — What SIM Binding Asks of India’s Messaging Users
+
+URL: https://www.pritirajbrahma.in/review/whatsapp-sim-binding-india-one-sim-one-identity/
+Author: Pritiraj Brahma
+Published: 2026-12-18 · Topic: Institutions & Reform
+
+From 1 January 2027, a new WhatsApp, Telegram or Signal account in India will open only if the SIM of the registering number is inside the phone. Existing users move over in graded steps with no end date. The rule targets a fraud wave that cost Indians ₹22,495 crore in 2025. It also lands on the way Indian families actually use phones: shared, passed around and often in someone else’s pocket.
+
+Provenance: Published 18 December 2026. The rule as first issued is taken from the Department of Telecommunications directions of 28 November 2025, as released by the Press Information Bureau on 1 December 2025. The changes of April, 10 December and 12 December 2026 are as quoted from DoT statements in reporting by ThePrint, Business Today and PTI; the full text of the December 2026 communications to companies has not been published. Fraud figures are Ministry of Home Affairs data as reported by ThePrint on 21 February 2026. Subscriber figures are from TRAI’s release for October 2026. Survey figures are from a CUTS International survey of 3,600 consumers and 600 small businesses released in February 2026, a civil-society sample, not an official one.
+
+A SIM proves that a number is inside a phone. It does not prove who is holding the phone.
+
+On 1 January 2027, a messaging app setting up a new account in India will look for one thing: the SIM of the number being registered, inside that handset. SIM binding is a reasonable answer to a real fraud problem. It also rests on an assumption about how Indians use phones that is not quite true.
+
+Four findings anchor this analysis:
+
+- The rule is now two rules. From 1 January 2027, app providers must “create new user accounts only with SIM binding”, DoT said on 12 December 2026. Accounts existing on 31 December will be bound through graded checks, prompts and only then restrictions, with no end date.
+- It has been softened three times in a year. The directions of 28 November 2025 gave apps 90 days and a six-hourly web logout. By April 2026 the deadline was 31 December and the logout was risk-based. On 10 December 2026, existing users were allowed to carry on while they are moved across.
+- The fraud it targets is large. Indians lost ₹22,495 crore to cyber fraud in 2025 and ₹22,845 crore in 2024, on Ministry of Home Affairs data, and complaints rose from 22.68 lakh to 28.15 lakh.
+- The phone is shared. About 86 per cent of consumers in a CUTS International survey let family members use their phone or SIM for messaging; in 39 per cent of those cases the SIM holder may not be present when the app checks. Among small businesses, 63 per cent run messaging across several devices.
+
+## What the rule actually checks
+
+SIM binding answers a narrow question: is the SIM for this number in this phone? Until now, a WhatsApp or Telegram account kept working after its SIM was thrown away, deactivated or taken abroad. The government’s case is that this lets scam operations run Indian numbers from abroad, including ‘digital arrest’ calls by fraudsters posing as officials. Binding closes that gap. An account can no longer outlive its SIM.
+
+What binding does not check is who bought the SIM. Identity is established once, at the point of sale. A fraud ring that buys SIMs issued in other people’s names, and keeps them in a rack of handsets, passes every binding check. The rule raises the cost of one method. It does not touch the weakest link: how easily a SIM can be obtained in someone else’s name.
+
+## Who carries the cost
+
+India is not a country of one person, one phone, one SIM. In October 2026 TRAI counted about 148 wireless connections for every 100 city residents, so many people hold two numbers. In villages it counted about 61, so many people share one.
+
+Each pattern meets the rule differently. The migrant worker whose SIM stays in the family phone in the village will be prompted. The Indian in the Gulf who keeps an Indian number for family and a local SIM in the handset is precisely the case the original directions called misuse. The small trader who takes orders on a desktop and two staff phones must relink them all to one SIM-bearing device.
+
+DoT has made sensible allowances: a computer needs no SIM if it is linked to a phone that has one, and roaming with the SIM in the handset is unaffected. One graded step deserves scrutiny. Apps may flag unbound accounts to other users, which DoT says “may be visibly and prominently identified”. A label meant for a fraud ring will also fall on a grandmother whose son’s SIM is in Dubai.
+
+## A deadline for some, a timetable for none
+
+The December changes moved judgement from the regulator to the companies. Each app now decides how fast to bind existing users, when to restrict features and when to log an account out. That avoids locking out genuine users. It also leaves a rule with no published measure: nobody has said how many accounts may fail the check, or how anyone will know whether fraud falls.
+
+This Review has argued in The Dashboard Problem that India measures whether a scheme was rolled out, not whether it worked. SIM binding will be reported as compliance. Its purpose was a fall in fraud.
+
+## The counter-case, honestly stated
+
+Fraud is moving faster than consultation. Each softening has bought companies time while scams continued. UPI apps have tied accounts to the SIM in the handset for years, and Indians adapted. A Home Ministry-chaired committee rejected WhatsApp’s offer to bind only a small share of its users, according to minutes reported by ThePrint. A graded rollout with no end date may mean no rollout.
+
+The urgency is right. But a bank account is held by one person; a family’s messaging is not. And if the SIM was issued on borrowed papers, binding it secures the fraudster’s account, not the citizen’s. The answer to a slow rollout is a published timetable and published results, not a harder cut-off that falls first on those least able to fix it.
+
+## What we would do
+
+- Publish a binding dashboard every month. Require each covered app to report accounts bound, prompted, restricted and logged out in India.
+- Measure fraud, not compliance. Ask the Indian Cyber Crime Coordination Centre to report losses by channel, so India can see whether messaging-app fraud falls after 1 January.
+- Fix the SIM before the app. Audit SIMs active against each identity document and tighten point-of-sale verification.
+- Write the exceptions down once. Publish one route for Indians abroad, shared family phones and multi-device businesses, instead of one per company.
+- Prompt privately before labelling publicly. Flag no account to other users until its holder has been prompted, helped and offered an appeal.
+
+A SIM proves that a number is inside a phone, not who bought the SIM. India should be clear which it is asking for, and publish the numbers that show whether it got it. Politics is the promise. Governance is the delivery.
 
 ---
 
