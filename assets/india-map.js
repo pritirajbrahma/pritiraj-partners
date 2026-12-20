@@ -23,7 +23,7 @@
       const proj = d3.geoMercator().fitExtent([[26, 30], [W - 26, H - 44]], india);
       const path = d3.geoPath(proj);
       const cities = [
-        { n: 'NEW DELHI', s: 'Government of India', c: [77.21, 28.61], t: 'ref', dx: 10, dy: -6 },
+        { n: 'NEW DELHI', s: 'Delhi NCR', c: [77.21, 28.61], t: 'eng', dx: 10, dy: -6 },
         { n: 'JAIPUR', s: 'Rajasthan', c: [75.79, 26.91], t: 'eng', dx: -10, dy: 18, anchor: 'end' },
         { n: 'ITANAGAR', s: 'Arunachal Pradesh', c: [93.61, 27.10], t: 'eng', dx: -8, dy: -20, anchor: 'end' },
         { n: 'GUWAHATI', s: 'Assam', c: [91.74, 26.14], t: 'eng', dx: -12, dy: -6, anchor: 'end' },
