@@ -1,7 +1,68 @@
 # The Pritiraj Review — full text
-> Every essay in The Pritiraj Review by Pritiraj Brahma, Indian political strategist, Managing Partner of Pritiraj & Partners (Bengaluru) and founder of East & Ember Hospitality Group. 49 essays, newest first. Canonical URLs are given for citation.
+> Every essay in The Pritiraj Review by Pritiraj Brahma, Indian political strategist, Managing Partner of Pritiraj & Partners (Bengaluru) and founder of East & Ember Hospitality Group. 50 essays, newest first. Canonical URLs are given for citation.
 
 Pritiraj Brahma is also the author of two novels (October 2026): The Kingmaker, a political thriller (https://www.amazon.in/dp/B0HM57N18P), and The Things We Kept, a love story (https://www.amazon.in/dp/B0HM7L78H4).
+
+---
+
+# Sixty-Three Votes a Booth — The Unit Economics of an Indian Election Campaign
+
+URL: https://www.pritirajbrahma.in/review/election-campaign-cost-india-sixty-three-votes-a-booth/
+Author: Pritiraj Brahma
+Published: 2026-12-20 · Topic: Institutions & Reform
+
+India’s 2024 general election is estimated to have cost ₹1.35 lakh crore, about ₹1,400 for every elector. The median Lok Sabha seat was won by 1,22,266 votes, which is about 63 votes in each polling booth. Campaigns now know to the rupee what a thousand impressions cost. Few can say what a vote cost. That is the number that decides elections.
+
+Provenance: Published 20 December 2026. Electorate, turnout and polling-station counts are the Election Commission of India’s figures for the 2024 general election. The margin distribution is from the Commission’s General Elections to Lok Sabha 2024: An Atlas (542 polled seats; Surat was uncontested); the median margin and NOTA counts are from an independent tabulation of the Commission’s statistical reports. Declared spending is from the Atlas (candidates) and the Association for Democratic Reforms’ analysis of party expenditure statements. The ₹1.35 lakh crore total is the Centre for Media Studies’ estimate, not an audited figure. Per-booth figures are this Review’s arithmetic on national averages; real booths vary widely. Cost-per-vote evidence comes from United States field experiments, because India has published almost none; the worked example states its assumptions. Disclosure: the author is Managing Partner of Pritiraj & Partners, which advises campaigns.
+
+A campaign that cannot say what a vote cost cannot say what it bought.
+
+An Indian campaign can usually say, by the evening, how many people a video reached, how many rallies were held and how many vehicles were on the road. Very few can say what a vote cost. That is not a minor gap in the accounts. It is the whole of the accounts. A campaign is an investment with one return, and the return is rarely measured.
+
+This essay asks what an Indian election campaign would look like if it were run the way a disciplined investor runs a portfolio: price the unit that matters, put capital where the next unit is cheapest, and keep a control group so that you know what worked.
+Four findings anchor this analysis:
+
+- The money that can be seen is a sliver of the money that is spent. Candidates in 2024 declared ₹863 crore and 32 parties declared ₹3,353 crore. The most cited estimate of the whole exercise is ₹1.35 lakh crore. The declared ledger is about 3 per cent of it.
+- Margins are large in aggregate and small on the ground. The median 2024 seat was won by 1,22,266 votes. Spread over about 1,934 polling stations, that is 63 votes a booth, or 32 people changing their minds.
+- The close seats are where the money has its highest return. 131 seats were won by under 5 per cent and 21 by under 1 per cent. In 20 seats, NOTA polled more than the margin.
+- The tactics that cost least per vote are the least glamorous. Randomised trials abroad find a door-to-door conversation the cheapest route to an extra vote, and mass email and automated calls the dearest, because they move nobody. India has published almost no such trials of its own.
+
+## A ledger nobody can read
+The law caps what a Lok Sabha candidate may spend at ₹95 lakh in the larger states. Spread over the 17.8 lakh electors of an average seat, that is about ₹5.33 an elector. The 543 winners declared an average of ₹57.23 lakh, a little under ₹3.21 an elector, on the Election Commission’s own Atlas. The spend of political parties, which carries most of the weight of a modern campaign, has no ceiling at all.
+
+Against that, the Centre for Media Studies put the total cost of the 2024 election at ₹1.35 lakh crore, about ₹1,400 an elector, including what the state itself spent to conduct it. Nobody can audit that figure, and this essay does not lean on its precision. The point is the ratio. Whatever the true total, the part that appears in any public account is a small fraction of it.
+For a campaign manager this is not, in the first instance, an ethical observation. It is a managerial one. Money that is not booked against an outcome cannot be judged by its outcome. Most campaign budgets are therefore defended by activity: so many rallies, so many crore impressions, so many WhatsApp groups. Activity is easy to count and easy to inflate. It is not a return.
+
+## What a margin looks like from the booth
+A national result is reported in seats and vote shares. A campaign is fought in about 10.5 lakh polling stations, each with an average of 922 electors and, in 2024, about 611 votes. Seen from there, even comfortable victories are made of small numbers.
+The median seat in 2024 was won by 1,22,266 votes, a margin that reads as a landslide on a results page. Divide it across the booths of an average seat and it is 63 votes each. Because a voter who switches sides takes a vote from one column and adds it to the other, it takes only about 32 switchers in each booth, around one voter in twenty, to overturn it. In a seat won by 1 per cent, it is three people a booth.
+Two things follow. First, the decisive unit of an Indian election is not the state, the seat or even the assembly segment. It is the booth, and the handful of households within it whose turnout or choice is genuinely open. Second, the largest pool of available votes in almost every booth is not the opponent’s supporters. It is the roughly 311 electors on the roll who did not vote at all.
+
+## What a vote actually costs
+If the booth is the unit, the question becomes what it costs to move one vote in it. India has almost no public evidence on this. The best-measured evidence anywhere comes from two decades of randomised field experiments in the United States, where campaigns and academics have assigned households at random to receive a canvasser, a call or a leaflet, and then checked the public turnout record.
+
+The ranking those experiments produce is consistent and humbling. A face-to-face conversation is the cheapest route to an extra vote. Leaflets, mail and paid calls cost several times as much. Email and automated calls had no detectable effect at all. And when the question is persuasion rather than turnout, the average effect of contact and advertising in general elections is close to zero.
+The dollar figures do not travel to India, and the voter is different. What travels is the ratio, and the reason behind it. People act on a request from someone they recognise. They scroll past a request from everyone else.
+
+## The portfolio, not the blitz
+Put the two halves together and the economics of a campaign change shape. The worked example below assumes that a trained worker’s conversation costs between ₹25 and ₹100 once wages, travel and supervision are counted, and that it takes 14 to 30 conversations to produce one extra vote. On those assumptions, the entire legal ceiling, spent on nothing but conversations, buys somewhere between 3,000 and 27,000 votes.
+That is the most useful number in this essay. It says that money alone decides only the closest contests, and that what decides the rest is organisation: the number of trained, trusted people a campaign can put in front of the right households, and the precision with which it chooses those households. Money is the cheapest input to buy and the least decisive. Attention, local credibility and booth-level knowledge are the scarce assets.
+
+This is where a campaign starts to look like a portfolio. Every booth has a history in the Commission’s Form 20, which publishes results polling station by polling station. Booths can be sorted into those that are safe, those that are lost and those that are genuinely open, and into those where the problem is persuasion and those where it is turnout. A rupee spent in a safe booth buys nothing it did not already have. A rupee spent in an open booth with low turnout among likely supporters may buy several times what it buys elsewhere. Allocation, not volume, is the strategy.
+
+## The counter-case, honestly stated
+Indian elections are not American ones. Votes here move with leaders, waves, alliances and identity, and a field experiment in Ohio says little about a village in Assam. Much of what decides a seat, such as the choice of candidate or a late alliance, cannot be bought booth by booth at all. And a campaign that slices the electorate too finely risks becoming a machine for counting voters rather than speaking to them.
+
+All of this is true, and none of it is an argument against measurement. If Indian voters respond differently, that is a reason to run the experiments here, not to skip them. Form 20 already gives every campaign a public, booth-level result to test itself against, so the test costs almost nothing. The candidate and the message still matter most. The unit economics decide whether the organisation behind them is spending well.
+
+## What we would do
+
+- Price the vote, not the reach. Report every programme in cost per verified conversation and estimated cost per vote moved, alongside the impressions and attendance figures that campaigns already collect.
+- Sort every booth before spending a rupee. Use the last two Form 20 results to classify each booth as safe, open or lost, and as a persuasion or a turnout problem. Put money and workers where the next vote is cheapest.
+- Keep holdout booths. Leave a random, matched handful of open booths outside each new programme. After counting, compare their Form 20 results with the rest. It is the cheapest audit a campaign will ever buy.
+- Budget for people before media. Fund trained, local, accountable booth workers first and buy reach with what remains. Mass contact is a complement to conversation, not a substitute for it.
+- Give the candidate four numbers every week. Booths covered, conversations held, cost per conversation and the turnout or persuasion gap still open. Everything else is commentary.
+Elections in India are won booth by booth, by margins that look enormous on a results page and turn out, on the ground, to be a few dozen people. The campaigns that know what each of those votes cost will spend less to win more. Politics is the promise. Governance is the delivery. Winning is the arithmetic in between.
 
 ---
 
