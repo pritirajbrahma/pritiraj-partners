@@ -54,7 +54,6 @@ The essays are a by-product of the firm’s practice, not a separate research op
 - [Pritiraj & Partners, firm homepage](https://www.pritirajbrahma.in/partners/)
 - [The Pritiraj Review](https://www.pritirajbrahma.in/review/): full essay index, filterable by topic and month.
 - [Pritiraj Brahma](https://www.pritirajbrahma.in/pritiraj-brahma/): author page.
-- [The Bodoland Index](https://www.pritirajbrahma.in/bodoland/): a yearly public-data scorecard for the Bodoland Territorial Region (BTR, formerly BTAD) of Assam, compiled by Pritiraj Brahma. Six measures scored by district against the Assam average: Bodo Accord 2020 delivery, incomes and enterprise, jobs for the young, the visitor economy (Manas), Bodoland Territorial Council (BTC) finances, and schools and health. It scores outcomes, not parties or people. First edition 2027; later editions each 27 January.
 - [RSS feed](https://www.pritirajbrahma.in/feed.xml)
 - [Sitemap](https://www.pritirajbrahma.in/sitemap.xml)
 
