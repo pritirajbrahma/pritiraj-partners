@@ -14,7 +14,7 @@ try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e
   var r=f.querySelector('input[name=purpose][value='+p+']');if(r)r.checked=true;var t=f.querySelector('[data-ttl]');if(t)t.textContent=TT[p];var d=f.querySelector('.done');if(d)d.hidden=true}
  function v(f,n){var el=[].slice.call(f.elements).filter(function(e){return e.name===n&&!e.disabled})[0];return el?el.value.trim():''}
  document.querySelectorAll('[data-form]').forEach(function(f){
-  setP(f,'investor');
+  setP(f,'mandate');
   f.querySelectorAll('input[name=purpose]').forEach(function(r){r.addEventListener('change',function(){setP(f,r.value)})});
   f.addEventListener('submit',function(ev){ev.preventDefault();
    var bad=[].slice.call(f.querySelectorAll('[required]')).filter(function(i){return !i.disabled&&!i.checkValidity()});
