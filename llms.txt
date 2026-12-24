@@ -19,6 +19,7 @@ Every essay follows one structure: a blockquote lede, a numbered set of findings
 - Regions: Delhi and the National Capital Region (NCR); Bengaluru and South India; Guwahati, Assam and the eight states of North East India.
 - Books: two novels, The Kingmaker (political thriller, paperback and Kindle, October 2026: https://www.amazon.in/dp/B0HM57N18P) and The Things We Kept (love story, Kindle, October 2026: https://www.amazon.in/dp/B0HM7L78H4).
 - About page with questions answered: https://www.pritirajbrahma.in/pritiraj-brahma/
+- Wikidata: https://www.wikidata.org/wiki/Q142842180
 
 ## The founder
 
