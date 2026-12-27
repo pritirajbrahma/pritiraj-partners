@@ -861,3 +861,29 @@ body::after{background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org
 .gh .ppl{gap:15px}
 .gh .ehero .ppl{gap:22px}
 .gh .ehero .ppl::before{width:1.5px;height:104px}
+/* Latest from Unmasked (YouTube): navy band under the Review cards */
+.gh .unm{background:#17243D;color:#F3EEE5;padding:var(--sp) 28px;border-bottom:1px solid #C9A659}
+.gh .unm .in{max-width:1180px;margin:0 auto}
+.gh .unm .k{color:#D9BE80}
+.gh .unm .rh h2{color:#FBF8F2}
+.gh .unm .b2d{border-color:#C9A659;color:#EBD49B}.gh .unm .b2d:hover,.gh .unm .b2d:focus-visible{background:#C9A659;color:#17243D}
+.gh .uvg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.gh .uvg.n2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.gh .uvg.n1{grid-template-columns:minmax(0,1fr)}
+.gh .vcard{display:flex;flex-direction:column;text-decoration:none;color:#F3EEE5;background:#1D2C49;border:1px solid rgba(201,166,89,.35);transition:transform .5s cubic-bezier(.2,.7,.2,1),border-color .5s,box-shadow .5s;box-shadow:0 30px 50px -34px rgba(0,0,0,.6)}
+.gh .vcard:hover,.gh .vcard:focus-visible{transform:translateY(-4px);border-color:#C9A659;box-shadow:0 40px 60px -34px rgba(0,0,0,.7)}
+.gh .vth{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;background:#0F1829}
+.gh .vth img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.gh .vcard:hover .vth img{transform:scale(1.03)}
+.gh .vpl{position:absolute;right:18px;bottom:18px;width:54px;height:54px;border-radius:50%;border:1px solid #C9A659;background:rgba(23,36,61,.62);transition:background .4s,transform .4s}
+.gh .vpl::after{content:"";position:absolute;left:21px;top:17px;border-style:solid;border-width:10px 0 10px 16px;border-color:transparent transparent transparent #EBD49B}
+.gh .vcard:hover .vpl{background:#C9A659;transform:scale(1.06)}.gh .vcard:hover .vpl::after{border-left-color:#17243D}
+.gh .vtx{display:flex;flex-direction:column;gap:12px;padding:26px 28px 24px;flex:1}
+.gh .vcard .rk{color:#D9BE80}
+.gh .vcard b{font-family:'Bodoni Moda',serif;font-weight:400;font-size:24px;line-height:1.2;color:#FBF8F2}
+.gh .vcard .rs{color:#C8C3B6;font-size:15px;line-height:1.6;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.gh .vcard .rm2{border-top-color:rgba(201,166,89,.28);color:#A9A79E}
+.gh .vcard .go2{color:#EBD49B}
+@media(min-width:901px){.gh .uvg.n1 .vcard{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.gh .uvg.n1 .vtx{padding:40px 40px 32px;justify-content:center}.gh .uvg.n1 .vcard b{font-size:clamp(28px,2.6vw,36px)}.gh .uvg.n1 .vtx .rm2{margin-top:18px}}
+@media(max-width:900px){.gh .uvg,.gh .uvg.n2{grid-template-columns:minmax(0,1fr)}.gh .unm{padding-left:20px;padding-right:20px}.gh .vpl{right:12px;bottom:12px;transform:scale(.78);transform-origin:100% 100%}.gh .vcard:hover .vpl{transform:scale(.82)}}
+@media(prefers-reduced-motion:reduce){.gh .vcard:hover,.gh .vcard:hover .vth img,.gh .vcard:hover .vpl{transform:none}}
