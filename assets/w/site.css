@@ -150,6 +150,7 @@ th:first-child,td:first-child{text-align:start;padding-inline-start:0}td:nth-chi
 .seg input:checked+span{background:var(--night);color:var(--ivory)}.seg input:focus-visible+span{outline:3px solid var(--fire);outline-offset:2px}
 .fld{display:block;margin-bottom:24px}.fld span{display:block;font-weight:600;margin-bottom:6px}
 .fld :is(input,select,textarea){width:100%;min-height:52px;border:0;border-bottom:1px solid var(--night);background:rgba(200,200,188,.35);padding:12px 14px;border-radius:0}
+.sd .em{font-weight:600;border-bottom:1px solid var(--fire);overflow-wrap:anywhere}
 .sd{display:grid;grid-auto-rows:1fr}.sd li{border-top:1px solid var(--line);padding:22px 0}.sd li:last-child{border-bottom:1px solid var(--line)}.sd p{margin-top:6px}
 .sent{margin-top:18px;font-weight:600}
 /* footer */
