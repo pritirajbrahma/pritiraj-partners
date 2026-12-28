@@ -388,3 +388,4 @@ a:hover>.im img{transform:scale(1.045)}a:hover .ar{transform:translateX(5px)}[di
 /* "What this means for companies" inside an essay */
 .ww.fc{background:var(--earth)}
 .brq{margin-top:clamp(28px,3.4vw,52px)}#brief{scroll-margin-top:90px}
+.eb>.cx{max-width:1000px;text-align:center;font-family:inherit}
