@@ -18,7 +18,7 @@ d.addEventListener('click',function(e){
 });
 d.addEventListener('keydown',function(e){if(e.key==='Escape'&&!$('lp').hidden){shut();$('lb').focus()}});
 function mail(s,L){
- var A=atob('cHJpdGlyYWpiMThAZ21haWwuY29t');
+ var A=atob('cGFydG5lckBwcml0aXJhamJyYWhtYS5pbg==');
  location.href='mailto:'+A+'?subject='+encodeURIComponent(s)+'&body='+encodeURIComponent(L.join('\n')+'\n');
  var p=$('sent');p.textContent=p.dataset.m+' ';var a=d.createElement('a');a.href='mailto:'+A;a.textContent=A;a.dir='ltr';p.append(a);
 }
