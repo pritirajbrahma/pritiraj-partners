@@ -17,6 +17,18 @@ d.addEventListener('click',function(e){
  }
 });
 d.addEventListener('keydown',function(e){if(e.key==='Escape'&&!$('lp').hidden){shut();$('lb').focus()}});
+function mail(s,L){
+ var A=atob('cHJpdGlyYWpiMThAZ21haWwuY29t');
+ location.href='mailto:'+A+'?subject='+encodeURIComponent(s)+'&body='+encodeURIComponent(L.join('\n')+'\n');
+ var p=$('sent');p.textContent=p.dataset.m+' ';var a=d.createElement('a');a.href='mailto:'+A;a.textContent=A;a.dir='ltr';p.append(a);
+}
+/* the state brief request on the page for companies works the same way */
+var b=$('brq');
+if(b)b.addEventListener('submit',function(e){
+ e.preventDefault();var L=[];
+ ['fn','fo','fs','fd'].forEach(function(i){var x=$(i),v=x.value.trim();if(v)L.push(x.closest('.fld').querySelector('span').textContent+': '+v)});
+ mail('Pritiraj & Partners | State brief request | '+[$('fs').value.trim(),$('fo').value.trim()].filter(Boolean).join(' | '),L);
+});
 /* the enquiry form writes an email in the visitor's own app; nothing is sent or stored from here */
 var f=$('enq');
 if(f){
@@ -24,12 +36,11 @@ if(f){
  pre();addEventListener('hashchange',pre);
  f.addEventListener('submit',function(e){
   e.preventDefault();
-  var A=atob('cHJpdGlyYWpiMThAZ21haWwuY29t'),org=$('fo').value.trim(),k=[0,1,2].filter(function(i){return $('ty'+i).checked})[0]||0,L=[];
+  var org=$('fo').value.trim(),k=[0,1,2].filter(function(i){return $('ty'+i).checked})[0]||0,L=[];
   /* only the questions shown for the chosen enquiry type go into the message */
   ['fn','fo','fr'+k,'fd'].forEach(function(i){var x=$(i),v=x.options?(x.value===''?'':x.options[x.selectedIndex].text):x.value.trim(),l=x.closest('.fld');if(v)L.push((l.querySelector('span[data-g="'+k+'"]')||l.querySelector('span')).textContent+': '+v)});
   var s=['Pritiraj & Partners | Mandate enquiry','East & Ember | Investor enquiry','Enquiry | www.pritirajbrahma.in'][k]+(org?' | '+org:'');
-  location.href='mailto:'+A+'?subject='+encodeURIComponent(s)+'&body='+encodeURIComponent(L.join('\n')+'\n');
-  var p=$('sent');p.textContent=p.dataset.m+' ';var a=d.createElement('a');a.href='mailto:'+A;a.textContent=A;a.dir='ltr';p.append(a);
+  mail(s,L);
  });
 }
 /* a picture that cannot load leaves its caption, not an empty frame */
