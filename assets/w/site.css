@@ -385,3 +385,5 @@ a:hover>.im img{transform:scale(1.045)}a:hover .ar{transform:translateX(5px)}[di
 .ifi .t0{fill:#17243D}.ifi .t1{fill:#405C45}.ifi .t2{fill:#C9A659}.ifi .t3{fill:#C8C8BC}.ifi text{font:600 19px var(--sans);fill:#F3EEE5}.ifi text.o{fill:#17243D}.ifi .ld{stroke:#17243D;stroke-width:1.4;fill:none}
 .lg{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 20px;font-size:15px}.lg span{display:inline-flex;align-items:center;gap:8px}.lg span:not(.s)::before{content:"";width:14px;height:14px;background:var(--k)}.k0{--k:#17243D}.k1{--k:#405C45}.k2{--k:#C9A659}.k3{--k:#C8C8BC}
 @media(max-width:820px){.ih .im.ifi{aspect-ratio:auto}.ifi svg{flex:none;height:auto}.ifi text{font-size:25px}}
+/* "What this means for companies" inside an essay */
+.ww.fc{background:var(--earth)}
