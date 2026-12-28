@@ -154,8 +154,8 @@ def main():
     s = page.read_text(encoding="utf-8")
     i, j = s.find(START), s.find(END)
     if i < 0 or j < i:
-        print("::error::unmasked markers not found in index.html")
-        return 1
+        print("The home page carries no Unmasked strip, nothing to refresh")
+        return 0
     new = s[:i] + block(videos) + s[j + len(END):]
     if new == s:
         print("No change")
