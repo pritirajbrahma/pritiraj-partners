@@ -394,3 +394,4 @@ a:hover>.im img{transform:scale(1.045)}a:hover .ar{transform:translateX(5px)}[di
 @media(max-width:1240px) and (min-width:1101px){.mn{gap:15px}.mn a{font-size:16px}.top .in{gap:16px}}
 
 .t3{grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-width:680px){.t3{grid-template-columns:minmax(0,1fr)}}
+.seg label{display:flex}.seg label span{flex:1;display:flex;align-items:center;justify-content:center;text-align:center;height:auto}

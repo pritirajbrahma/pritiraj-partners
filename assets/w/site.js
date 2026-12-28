@@ -39,7 +39,7 @@ if(f){
   var org=$('fo').value.trim(),k=[0,1,2].filter(function(i){return $('ty'+i).checked})[0]||0,L=[];
   /* only the questions shown for the chosen enquiry type go into the message */
   ['fn','fo','fr'+k,'fd'].forEach(function(i){var x=$(i),v=x.options?(x.value===''?'':x.options[x.selectedIndex].text):x.value.trim(),l=x.closest('.fld');if(v)L.push((l.querySelector('span[data-g="'+k+'"]')||l.querySelector('span')).textContent+': '+v)});
-  var s=['Pritiraj & Partners | Mandate enquiry','East & Ember | Investor enquiry','Enquiry | www.pritirajbrahma.in'][k]+(org?' | '+org:'');
+  var s=['Pritiraj & Partners | Advice enquiry','East & Ember | Investor enquiry','Enquiry | www.pritirajbrahma.in'][k]+(org?' | '+org:'');
   mail(s,L);
  });
 }
