@@ -2,6 +2,8 @@
 > Every essay in The Pritiraj Review by Pritiraj Brahma, Indian political strategist, geopolitical and policy adviser to companies, Managing Partner of Pritiraj & Partners (New Delhi) and founder of East & Ember Hospitality Group. 43 essays, newest first. Canonical URLs are given for citation.
 >
 > Pritiraj & Partners advises companies on the geopolitics, policy and state politics behind their decisions in India: https://www.pritirajbrahma.in/for-companies/
+>
+> Copyright: © 2026 Pritiraj & Partners LLP. The author is Pritiraj Brahma.
 
 Pritiraj Brahma is also the author of two novels (October 2026): The Kingmaker, a political thriller (https://www.amazon.in/dp/B0HM57N18P), and The Things We Kept, a love story (https://www.amazon.in/dp/B0HM7L78H4).
 
@@ -15,11 +17,11 @@ Published: 2026-12-24 · Topic: Governance & Delivery
 
 Parliament has moved the end date of Delhi’s shield for unauthorised colonies to December 2030. It is the eleventh end date for a protection first granted for one year in 2006. About 45 lakh residents are shielded from demolition, but only about 40,000 ownership papers had been issued by March 2026. The stopgap works. That is why nothing replaces it.
 
-Provenance: Published 24 December 2026. The National Capital Territory of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026 was passed by the Rajya Sabha on 22 December and the Lok Sabha on 23 December, and takes effect once it is assented to and notified. Its contents are from published summaries by SCC Online and Zeus Law Associates. The shield covers several categories, including slum clusters, farmhouses and rural godowns; the 1,511 colonies are the subset listed for regularisation. The resident count of 45 lakh was cited with the government’s April 2026 statement; the DDA’s scheme page says about 40 lakh. Two colony counts appear because the sources count different things: 1,731 is the number covered by PM-UDAY, and 1,799 is the Economic Survey’s count for the city, as reported by The Tribune. ThePrint reported in January 2025 that more than 65 colonies classed as affluent were outside the scheme, which would account for most of the gap; we found no official reconciliation. Pace and per-household figures are this Review’s arithmetic. Edited 29 December 2026 for clarity and to add a section for companies.
+Provenance: Published 24 December 2026. The National Capital Territory of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026 was passed by the Rajya Sabha on 22 December and the Lok Sabha on 23 December, and received the President&rsquo;s assent on 26 December. Updated 29 December 2026 to record the assent. Its contents are from published summaries by SCC Online and Zeus Law Associates. The shield covers several categories, including slum clusters, farmhouses and rural godowns; the 1,511 colonies are the subset listed for regularisation. The resident count of 45 lakh was cited with the government’s April 2026 statement; the DDA’s scheme page says about 40 lakh. Two colony counts appear because the sources count different things: 1,731 is the number covered by PM-UDAY, and 1,799 is the Economic Survey’s count for the city, as reported by The Tribune. ThePrint reported in January 2025 that more than 65 colonies classed as affluent were outside the scheme, which would account for most of the gap; we found no official reconciliation. Pace and per-household figures are this Review’s arithmetic. Edited 29 December 2026 for clarity and to add a section for companies.
 
 A protection that never has to report progress removes the pressure to make any.
 
-On 23 December the Lok Sabha passed a Bill that the Rajya Sabha had passed a day earlier. Its main effect is simple. A law due to lapse on 31 December 2026 will now run to 31 December 2030. The law shields Delhi’s unauthorised colonies, slum clusters and several other kinds of irregular building from demolition and sealing while the government decides what to do about them.
+On 23 December the Lok Sabha passed a Bill that the Rajya Sabha had passed a day earlier. Its main effect is simple. A law due to lapse on 31 December 2026 will now run to 31 December 2030. The President gave assent on 26 December. The law shields Delhi’s unauthorised colonies, slum clusters and several other kinds of irregular building from demolition and sealing while the government decides what to do about them.
 
 The current Act dates from 2011. The idea dates from 19 May 2006, when Parliament gave the same protection for one year. By the end of 2030 that year will have lasted more than twenty-four. About 45 lakh people live in these colonies, and nobody should want bulldozers there. The question is what a city pays when it neither accepts a settlement nor refuses it, and who is sent the bill.
 
@@ -41,7 +43,7 @@ Figure 1
 
 Eleven end dates for one temporary law
 
-Years of protection from 19 May 2006 to the end date Parliament set each time. The gold bar is the extension passed this week.
+Years of protection from 19 May 2006 to the end date Parliament set each time. The gold bar is the extension passed in December 2026.
 
 Longer than the plan it was waiting for. Master Plan 2021 was notified in February 2007 and replaced in August 2026. The stopgap that was meant to bridge to a settled plan has already outlived it.
 
@@ -109,7 +111,7 @@ Sources: PRS Legislative Research on the 2011 and 2021 Bills; Municipal Corporat
 
 ## The case against this view
 
-The strongest defence of the shield is that the alternative is worse. These colonies exist because planned Delhi did not build enough homes that working families could afford. To let the law lapse would put lakhs of homes at risk for a failure of supply that was not theirs. Support for the Bill this week crossed party lines, although members also asked why the answer is always a new date and never a permanent one. Regularisation is also slow for real causes: overlapping agencies, missing layouts, and land in the Ridge or on the Yamuna floodplain that cannot safely be regularised at all.
+The strongest defence of the shield is that the alternative is worse. These colonies exist because planned Delhi did not build enough homes that working families could afford. To let the law lapse would put lakhs of homes at risk for a failure of supply that was not theirs. Support for the Bill in Parliament crossed party lines, although members also asked why the answer is always a new date and never a permanent one. Regularisation is also slow for real causes: overlapping agencies, missing layouts, and land in the Ridge or on the Yamuna floodplain that cannot safely be regularised at all.
 
 All of that supports an extension. None of it supports an extension without conditions. A protection that never has to report progress removes the pressure to make any. The people it shelters are the ones left waiting.
 
@@ -135,13 +137,13 @@ URL: https://www.pritirajbrahma.in/review/gst-arrest-power-amendment-bill-2026-t
 Author: Pritiraj Brahma
 Published: 2026-12-24 · Topic: State Capacity
 
-A Bill before Parliament would end the power of GST officers to arrest and lift the threshold for prosecution to ₹5 crore. Between 2017 and 2024, 86 per cent of GST arrests were made in fake-credit cases, where only 9 per cent of the money was recovered. The handcuffs were not protecting the revenue. The question is what will.
+A Bill passed by Parliament on 28 December would end the power of GST officers to arrest and lift the threshold for prosecution to ₹5 crore. Between 2017 and 2024, 86 per cent of GST arrests were made in fake-credit cases, where only 9 per cent of the money was recovered. The handcuffs were not protecting the revenue. The question is what will.
 
-Provenance: Published 24 December 2026. Updated the same day, after the Lok Sabha passed the Bill; it still needs the Rajya Sabha and assent, and is not yet law. Its provisions are taken from published summaries of Bill No. 163 of 2026, not from the gazetted text; the existing law is from the CBIC’s text of the Act. Case, recovery and arrest data to March 2024 are from the table the Revenue filed in the Supreme Court; later years are from a written reply in the Rajya Sabha as reported by Juris Hour. Both cover central GST formations only. Detected amounts are officers’ estimates and not confirmed demands. Shares and rates are this Review’s arithmetic. Edited 29 December 2026 for clarity and to add a section for companies.
+Provenance: Published 24 December 2026. Updated 29 December 2026, after Parliament cleared the Bill; no report of the President’s assent had been found by then. Its provisions are taken from published summaries of Bill No. 163 of 2026, not from the gazetted text; the existing law is from the CBIC’s text of the Act. Case, recovery and arrest data to March 2024 are from the table the Revenue filed in the Supreme Court; later years are from a written reply in the Rajya Sabha as reported by Juris Hour. Both cover central GST formations only. Detected amounts are officers’ estimates and not confirmed demands. Shares and rates are this Review’s arithmetic. Edited 29 December 2026 for clarity and to add a section for companies.
 
 A tax system can afford to put away the handcuffs when cheating is hard to start and quick to spot.
 
-For nine years the officers who collect GST have also been able to arrest those they suspect of evading it. The government now proposes to give that power up. The Central Goods and Services Tax (Amendment) Bill, 2026, introduced on 21 December, omits section 69 of the Act altogether. “Arrest powers should not remain with GST officials,” the Finance Minister told the Lok Sabha on 23 December, “because their duty is to raise revenue.”
+For nine years the officers who collect GST have also been able to arrest those they suspect of evading it. Parliament has now voted to give that power up. The Central Goods and Services Tax (Amendment) Bill, 2026, introduced on 21 December, omits section 69 of the Act altogether. “Arrest powers should not remain with GST officials,” the Finance Minister told the Lok Sabha on 23 December, “because their duty is to raise revenue.”
 
 The obvious worry is that compliance will slacken once the threat goes. The government’s own numbers suggest a different worry. The threat was rarely used, was used mostly where the money had already gone, and did little to bring it back. Taking it away costs less than it seems. It also fixes less than it seems.
 
@@ -199,9 +201,9 @@ What the Bill would change, and what it would leave alone
 
 The Central GST Act as it stands, against the Central Goods and Services Tax (Amendment) Bill, 2026.
 
-Sources: Central Goods and Services Tax Act, 2017, sections 54, 69 and 132 (CBIC text); published summaries of Bill No. 163 of 2026 by Business Standard, LiveLaw and A2Z Taxcorp. The Lok Sabha passed the Bill on 24 December 2026; it is not yet law.
+Sources: Central Goods and Services Tax Act, 2017, sections 54, 69 and 132 (CBIC text); published summaries of Bill No. 163 of 2026 by Business Standard, LiveLaw and A2Z Taxcorp. Parliament cleared the Bill on 28 December 2026; it was awaiting the President’s assent on 29 December.
 
-Three limits deserve as much attention as the headline. First, this is not yet law. The Lok Sabha passed the Bill on 24 December, but it still needs the Rajya Sabha and the President’s assent, and most of it would take effect on 1 April 2027. Second, the Central Act binds central officers. Each State has its own GST Act, and until those are amended a State officer’s power is a matter for the State. Third, ordinary criminal law remains. A fake invoice can also be a forgery or a fraud, and the police do not need section 69 to say so.
+Three limits deserve as much attention as the headline. First, the change has not started. The Lok Sabha passed the Bill on 24 December and the Rajya Sabha cleared it on 28 December. It now needs the President’s assent, and its changes to the Central Act would take effect on 1 April 2027. Second, the Central Act binds central officers. Each State has its own GST Act, and until those are amended a State officer’s power is a matter for the State. Third, ordinary criminal law remains. A fake invoice can also be a forgery or a fraud, and the police do not need section 69 to say so.
 
 The promise on refunds needs the same care. In October the Finance Minister said 90 per cent of refunds would be issued within three working days. The Council’s written recommendations contain no such figure. They cut the time to acknowledge a claim from 15 days to 10. The published summaries of the Bill keep the outer limit of 60 days for a final order. The three-day promise may arrive through the rules. Until it does, it is an intention and not a right.
 
@@ -211,7 +213,7 @@ If arrest did not protect the revenue, what does? The best evidence is at the po
 
 ## What this means for companies
 
-- Do not plan as if the risk has gone. The Bill still needs the Rajya Sabha and the President’s assent, and most of it would take effect on 1 April 2027. Prosecution would survive above ₹5 crore.
+- Do not plan as if the risk has gone. The Bill has cleared Parliament but still needs the President’s assent, and its changes to the Central Act would take effect on 1 April 2027. Prosecution would survive above ₹5 crore.
 
 - Look at each State separately. The Central Act binds central officers. Until a State amends its own GST Act, its officers’ powers are a matter for that State.
 
@@ -685,71 +687,73 @@ The question for young India is not whether AI will take jobs. It is whether any
 
 ---
 
-# The Free Rail Has a Price — Who Pays Now That UPI Carries a Fee
+# The Free Rail Has a Price — Who Pays When UPI Carries a Fee
 
 URL: https://www.pritirajbrahma.in/review/upi-charges-mdr-who-pays-the-free-rail-has-a-price/
 Author: Pritiraj Brahma
 Published: 2026-12-11 · Topic: Political Economy
 
-Since 15 October 2026, merchants pay 0.4 per cent on UPI payments above ₹2,000. Customers pay nothing and person-to-person transfers stay free. The fee ends six years in which the rail ran at zero charge on a Budget subsidy that never covered its cost. What matters now is who the fee falls on, and whether anyone publishes it.
+NPCI set out a 0.4 per cent merchant fee on UPI payments above ₹2,000, to start on 15 October 2026. Two days before the start it deferred the fee, and no new date has been given. UPI still runs at zero charge, on a Budget subsidy that has never covered its cost. What matters is who would pay, and whether anyone publishes it.
 
-Provenance: Published 11 December 2026. The fee schedule is NPCI’s merchant discount rate framework announced in September 2026 and in force from 15 October 2026. Transaction volumes are NPCI’s monthly statistics for November 2026. Subsidy figures are from the Union Budget documents of 1 February 2026 as reported by Business Standard; the industry cost estimate is the industry’s own and is not independently verified. Edited 29 December 2026 for clarity and to add a section for companies.
+Provenance: Published 11 December 2026. The fee schedule is NPCI’s merchant discount rate framework announced in September 2026. Corrected 30 December 2026: the earlier version said the fee had been in force since 15 October. NPCI deferred it on 13 October, and the Finance Ministry confirmed in the Rajya Sabha on 22 December that no new date has been set. Transaction volumes are NPCI’s monthly statistics for November 2026. Subsidy figures are from the Union Budget documents of 1 February 2026 as reported by Business Standard; the industry cost estimate is the industry’s own and is not independently verified. Edited 29 December 2026 for clarity and to add a section for companies.
 
-UPI was free to the people who used it. It was never free to the system that ran it. The new fee does not change what UPI costs. It changes who pays.
+UPI was free to the people who used it. It was never free to the system that ran it. The deferred fee would not change what UPI costs. It would change who pays.
 
-UPI has been the country’s favourite public good: instant, universal and free. From 15 October 2026 it carries a charge. The charge is narrower than the headlines suggest, and the pressure behind it is older than the decision. UPI was always going to cost something. The question is who pays, and whether anyone is required to say.
+UPI has been the country’s favourite public good: instant, universal and free. In September 2026 NPCI set out a charge, to begin on 15 October. On 13 October it put the start off until after Diwali, and on 22 December the Finance Ministry told the Rajya Sabha that the fee remains deferred, without a new date. The charge is narrower than the headlines suggest, and the pressure behind it is older than the decision. A delay does not remove that pressure. The question is still who pays, and whether anyone is required to say.
 
 ## Four findings
 
-- The customer still pays nothing. Under the framework NPCI announced in September 2026, a merchant discount rate of 0.4 per cent applies only to payments to merchants above ₹2,000, capped at ₹300 on payments of ₹75,000 and above. Person-to-person transfers remain free. Small merchants receiving up to ₹1 lakh a month through QR codes are exempt. Merchants may not add a surcharge, and apps may not charge consumers.
+- Nobody pays yet, and the customer would not pay later. Under the framework NPCI announced in September 2026, a merchant discount rate of 0.4 per cent would apply only to payments to merchants above ₹2,000, capped at ₹300 on payments of ₹75,000 and above. Person-to-person transfers would remain free. Small merchants receiving up to ₹1 lakh a month through QR codes would be exempt. Merchants could not add a surcharge, and apps could not charge consumers.
 
 - The subsidy never matched the cost. UPI has run at zero merchant charge since January 2020, funded by a Budget incentive. The Union Budget of February 2026 allocated ₹2,000 crore for FY27. FY26 finished at ₹2,196.21 crore against a budget estimate of ₹437 crore, and FY24 needed ₹3,631 crore. The industry puts the true annual cost at ₹10,000–15,000 crore.
 
 - The scale is now national infrastructure. NPCI recorded 24.72 billion UPI transactions worth ₹31.13 lakh crore in November 2026, an average of 824 million a day, up 21 per cent in volume and 18 per cent in value on a year earlier.
 
-- Essentials are carved out. Payments for railways, telecom, insurance, fuel, farm inputs and utilities carry a flat ₹5. Capital-market payments carry 0.02 per cent, capped at ₹300. Five per cent of the fee collected goes to a fund for small merchants.
+- Essentials are carved out. Payments for railways, telecom, insurance, fuel, farm inputs and utilities would carry a flat ₹5. Capital-market payments would carry 0.02 per cent, capped at ₹300. Five per cent of the fee collected would go to a fund for small merchants.
 
 Figure 1
 
-What a UPI payment costs now
+What a UPI payment would cost under the deferred framework
 
-The merchant discount rate in force from 15 October 2026.
+The merchant discount rate NPCI announced in September 2026. It has not taken effect.
 
-The fee sits in the price, not on the receipt. Because merchants cannot surcharge, the cost will appear, if at all, in prices. That is why its incidence needs to be measured rather than assumed.
+The fee would sit in the price, not on the receipt. Because merchants could not surcharge, the cost would appear, if at all, in prices. That is why its incidence needs to be measured rather than assumed.
 
-Source: NPCI merchant discount rate framework, September 2026. A merchant above ₹1 lakh a month for three consecutive months moves into the charged category.
+Source: NPCI merchant discount rate framework, September 2026. A merchant above ₹1 lakh a month for three consecutive months would move into the charged category.
 
 ## The free rail ran on a subsidy that never covered its cost
 
-Every UPI payment uses bank servers, app infrastructure, fraud monitoring and NPCI’s switch. Under zero pricing, banks and apps carried those costs and the Budget reimbursed part of them. The reimbursement was set each year, fell well short of what the industry said it needed, and was repeatedly topped up after the fact. A budget estimate of ₹437 crore that ends the year at ₹2,196 crore is not a funding model. It is a negotiation.
+Every UPI payment uses bank servers, app infrastructure, fraud monitoring and NPCI’s switch. Under zero pricing, banks and apps carry those costs and the Budget reimburses part of them. The reimbursement is set each year, falls well short of what the industry says it needs, and has been repeatedly topped up after the fact. A budget estimate of ₹437 crore that ends the year at ₹2,196 crore is not a funding model. It is a negotiation.
 
-A system handling more than 800 million payments a day cannot run indefinitely on an annual line item. Some form of charge was always coming. The design question was where to put it so that it did not undo what made UPI work.
+A system handling more than 800 million payments a day cannot run indefinitely on an annual line item. Some form of charge is likely to return. The design question is where to put it so that it does not undo what made UPI work.
 
-## The fee falls on larger purchases at larger merchants
+## The fee would fall on larger purchases at larger merchants
 
-The threshold matters. The tea stall, the auto fare and the vegetable vendor stay free, and most small merchants are exempt outright. The fee falls on larger purchases at larger merchants: electronics, appliances, furniture and travel. Those merchants already pay a fee on card payments, so UPI now looks more like the rest of the payments system and less like an exception.
+The threshold matters. Under the framework, the tea stall, the auto fare and the vegetable vendor stay free, and most small merchants are exempt outright. The fee would fall on larger purchases at larger merchants: electronics, appliances, furniture and travel. Those merchants already pay a fee on card payments, so UPI would look more like the rest of the payments system and less like an exception.
 
-The risk lies in behaviour. A merchant can split a bill to stay under ₹2,000, keep receipts below the ₹1 lakh line, or quietly prefer cash for larger amounts. None of this is visible unless NPCI and the RBI publish who is paying, how much, and whether cash use is rising in the categories the fee touches.
+The risk lies in behaviour. A merchant could split a bill to stay under ₹2,000, keep receipts below the ₹1 lakh line, or quietly prefer cash for larger amounts. None of this would be visible unless NPCI and the RBI publish who is paying, how much, and whether cash use is rising in the categories the fee would touch.
 
 ## What this means for companies
 
-- Work out your own exposure. Sort your sales by payments above ₹2,000. The fee is 0.4 per cent, capped at ₹300, and a flat ₹5 applies in categories such as railways, telecom, insurance, fuel and utilities.
+- Work out your own exposure now. No fee is due today. Sort your sales by payments above ₹2,000, so you know the cost if the framework returns: 0.4 per cent, capped at ₹300, with a flat ₹5 in categories such as railways, telecom, insurance, fuel and utilities.
 
-- Do not pass it on at the till. Merchants may not add a surcharge. Any recovery has to come through prices.
+- Do not plan to pass it on at the till. The framework does not let merchants add a surcharge. Any recovery would have to come through prices.
 
-- Do not split bills to stay under the line. It distorts your own records, and the exemption for small merchants ends after three consecutive months above ₹1 lakh.
+- Do not split bills to stay under the line. It would distort your own records, and the exemption for small merchants would end after three consecutive months above ₹1 lakh.
 
 ## The case against this view
 
 A fee on a public good is a fee on inclusion. UPI grew because it cost nothing, and any charge, however narrow, gives merchants a reason to prefer cash and the system a reason to keep raising the rate. The Budget subsidy, for all its flaws, kept the promise simple.
 
-That risk is real, which is why the threshold, the exemptions and the ban on surcharges are the right design. But a promise funded by an allocation that misses its own estimate by a factor of five is not simple. It is fragile. A small, published fee is more durable than a subsidy renegotiated every February.
+That risk is real, which is why the threshold, the exemptions and the ban on surcharges are the right design. But a promise funded by an allocation that misses its own estimate by a factor of five is not simple. It is fragile. A small, published fee would be more durable than a subsidy renegotiated every February.
 
 ## What we would do
 
+- End the open-ended delay. Give a start date, or withdraw the framework. Merchants cannot plan for a fee that is announced, deferred and undated.
+
 - Publish the cost of a UPI payment. NPCI and the RBI should publish each year what a transaction costs the system and how fee income is shared between banks, apps and NPCI.
 
-- Publish who pays. Report fee collections by merchant category and city size every quarter, so any shift back to cash shows up early.
+- Publish who pays. Once a fee begins, report collections by merchant category and city size every quarter, so any shift back to cash shows up early.
 
 - Make the no-surcharge rule enforceable. Print a complaint route on every merchant QR code, and publish how many complaints are received and resolved.
 
@@ -1505,65 +1509,65 @@ URL: https://www.pritirajbrahma.in/review/eight-hundred-and-fifty-seats-what-del
 Author: Pritiraj Brahma
 Published: 2026-08-08 · Topic: Institutions & Reform
 
-The Delimitation Bill, 2026 proposes an 850-member Lok Sabha with 272 seats reserved for women. The seat count is the least consequential thing about it.
+A law in force since 12 December 2026 adds 50 per cent to every state’s Lok Sabha seats, under a ceiling of 850, and reserves a third of them for women. The seat count is the least consequential thing about it.
 
-Provenance: Published 8 August 2026; revised 31 August 2026 to add two figures and a provenance line. Seat scenarios are from analysis circulated by ISAS drawing on projected 2026 population; they are projections, not measurements, and the 2027 census has not reported. The aggregate southern position, 66 additional seats on a share near 24 per cent, is on the government’s own figures. The three delimitations between 1951 and 1971 took the House from 494 to 543 seats, frozen since 1972 on 1971 census data. Articles 82 and 170 of the Constitution govern parliamentary and assembly delimitation respectively. The 848-seat figure is the proposed upper bound as published. Data vintage note: every seat number in this essay depends on a census that has not been conducted, so all of them will move; the argument is about which quantity the debate is tracking, not about the precise counts. Edited 29 December 2026 for clarity and to add a section for companies.
+Provenance: Published 8 August 2026; revised 31 August 2026 to add two figures and a provenance line; edited 29 December 2026 for clarity and to add a section for companies. Rewritten in part on 30 December 2026, because the Bill it first described was withdrawn and a different law took its place: the Constitution (One Hundred and Seventh Amendment) Act, 2026 and the Delimitation Act, 2026, in force from 12 December. The provisions are from PRS Legislative Research, the Press Information Bureau and published summaries, not from the gazetted text. PRS gives 824 seats; an exact 50 per cent increase on 543 is 814.5, and the difference comes from rounding by state. Population scenarios are from analysis circulated by ISAS drawing on projected 2026 population; they are projections, not measurements. The three delimitations between 1951 and 1971 took the House from 494 to 543 seats, frozen since 1972 on 1971 census data. Articles 82 and 170 of the Constitution govern parliamentary and assembly delimitation respectively.
 
-India is arguing about how many seats each state gets. The harder questions are being decided almost without argument: who draws the boundaries, on what data, and what happens to the assemblies.
+India has settled how many seats each state gets. The harder questions were decided almost without argument: who draws the boundaries, on what data, and what happens to the assemblies.
 
-The Delimitation Bill, 2026 was introduced in the Lok Sabha on 16 April 2026 by the Minister of Law and Justice, Arjun Ram Meghwal. It proposes to raise the strength of the House from 543 to 850, with 815 members from the states and 35 from the Union territories. The Union Home Minister set out the government’s arithmetic in the debate. Under a 50 per cent expansion, the southern states’ 129 seats would rise to 195, leaving their share of the House at roughly 24 per cent, effectively unchanged. The Law Minister told the House that the results of Census 2027 are not expected before the end of 2027 or the beginning of 2028. The Bill therefore allows a Delimitation Commission to be set up ahead of the census, to shorten the path to reserving 272 seats for women.
+The first attempt failed. The Delimitation Bill of April 2026 depended on a constitutional amendment that the Lok Sabha rejected on 17 April, by 298 votes to 230, short of two-thirds. A new package was introduced on 30 November. The Lok Sabha passed it on 1 December and the Rajya Sabha on 3 December. Once 14 states had ratified the amendment, the President gave assent on 12 December, and the laws took effect the same day. Every state’s and Union territory’s Lok Sabha seats will rise by 50 per cent. PRS Legislative Research puts the new House at 824 members, up from 543, under a ceiling of 850. Each state’s share stays frozen until 2051. One-third of seats will be reserved for women from the first delimitation, without waiting for Census 2027.
 
-The public argument so far is about how many seats, and for whom. That is the least consequential part of the exercise.
+The public argument was about how many seats, and for whom. That is the least consequential part of the exercise.
 
 ## Five findings
 
-- The “loss of seats” fear was always about share, not count. Every published scenario that holds the House at 543 shrinks the South. Analysis circulated by ISAS, drawing on projected 2026 population, finds that reapportioning 543 seats would give Uttar Pradesh eleven more and Bihar ten more, while Tamil Nadu and Kerala each lose eight. Expanding to 848 seats changes how the imbalance shows, not whether it exists. Uttar Pradesh gains 63 and Bihar 39, while Tamil Nadu gains ten and Kerala none. Absolute counts rise, relative weight falls.
+- The “loss of seats” fear was always about share, and the law freezes share. Scenarios published before the law show why the fight was fierce. Analysis circulated by ISAS, drawing on projected 2026 population, found that reapportioning 543 seats would give Uttar Pradesh eleven more and Bihar ten more, while Tamil Nadu and Kerala would each lose eight. Expanding to 848 seats by population would have given Uttar Pradesh 63 more and Bihar 39, while Tamil Nadu gained ten and Kerala none. The law does neither. Every state grows by half.
 
-- An expansion model buys peace on the count and concedes the ratio. The government’s own figures make this explicit: the South’s seats rise by 66, and its share stays near 24 per cent. That is a defensible political settlement, and it should be argued for on those terms.
+- The settlement buys peace now and postpones the cost. The five southern states hold 129 of 543 seats today, about 24 per cent, and an equal increase for all keeps that share. States whose populations have grown faster stay under-represented for another 25 years. PRS notes that votes in different states will carry different weight. That is a defensible political settlement, and it should be argued for on those terms.
 
-- The sequencing is the substantive reform. Under Articles 82 and 170, delimitation follows a census. The Bill decouples the constitution of the Commission from the availability of the 2027 count. The reason is real, because women’s reservation would otherwise wait for the count. But it changes what the Commission works from, and that deserves more scrutiny than the seat table.
+- The sequencing is the substantive reform. Women’s reservation no longer waits for Census 2027. It starts with the first delimitation under the new law, which can use the 2011 count. The reason is real, because the 2027 results are not expected before late 2027. But it means drawing lines on a count that is fifteen years old, and that deserves more scrutiny than the seat table.
 
-- The effect on state assemblies is larger, and nobody has examined it. Article 170 governs state legislative assemblies. A national delimitation is also a redrawing of every assembly map in the country, with a women’s quota applied within it. Almost the entire public debate has been about 543 versus 850. Almost none of it has been about the several thousand assembly constituencies that will be redrawn on the same data at the same time.
+- The effect on state assemblies is larger, and few have examined it. Assembly seats rise by 50 per cent as well, and the largest permitted assembly goes from 500 members to 650. A national delimitation is also a redrawing of every assembly map in the country, with a women’s quota applied within it. Almost the entire public debate has been about the size of the Lok Sabha. Almost none of it has been about the several thousand assembly constituencies that will be redrawn on the same data at the same time.
 
-- The freeze being lifted is 55 years old. The three delimitations between 1951 and 1971 took the House from 494 to 543 seats; the count has been frozen since 1972 on 1971 census data. India is correcting more than half a century of drift in one motion, against a population that has roughly tripled.
+- The freeze has been extended, not lifted. The three delimitations between 1951 and 1971 took the House from 494 to 543 seats; the count has been frozen since 1972 on 1971 census data. The law raises the count and keeps the shares. India is adding seats without correcting half a century of drift between states.
 
 Figure 1
 
-Absolute counts rise. Relative weight falls. Both models do this.
+What population would have done, and what the law does
 
-Change in Lok Sabha seats under two reapportionment scenarios, on projected 2026 population.
+Change in Lok Sabha seats for four states: two population-based scenarios published before the law, and the law’s equal 50 per cent increase.
 
-Expanding the House does not fix the imbalance; it changes its expression. Under the government’s own figures the South’s seats rise by 66 while its share stays near 24 per cent. That is a defensible political settlement, and it should be argued for on those terms rather than presented as though nothing has moved. The “loss of seats” fear was always about share, not count.
+The law avoids the fight over share by freezing it. A population-based House would have moved weight from south to north. An equal increase moves none, and leaves the difference in the value of a vote to grow until 2051.
 
-Sources: analysis circulated by ISAS drawing on projected 2026 population, for the 543-seat and 848-seat scenarios; government figures for the aggregate southern position. Projections are not measurements, and the 2027 census has not reported.
+Sources: analysis circulated by ISAS drawing on projected 2026 population, for the 543-seat and 848-seat scenarios; the Constitution (One Hundred and Seventh Amendment) Act, 2026 for the 50 per cent increase. The last column is this Review’s arithmetic on present seats of 80, 40, 39 and 20. Half of 39 is 19.5, so Tamil Nadu’s figure depends on rounding.
 
-## Nobody has said which population figure will be used
+## The boundaries will rest on a fifteen-year-old count
 
-Delimitation is an exercise in dividing a number. How many seats a state receives, where the lines fall and which constituencies are reserved all depend on which population figure is used.
+Delimitation is an exercise in dividing a number. The law has fixed how many seats each state receives. Where the lines fall inside a state, and which constituencies are reserved, still depend on which population figure is used.
 
-India’s position is unusual. The 2021 census was postponed; enumeration is now scheduled across 2026 and 2027, with house-listing in 2026, the population count in February 2027, and a reference date of 1 March 2027. The Law Minister’s own statement is that results will not be available until late 2027 at the earliest. A Commission constituted before that must work from something else: 2011 census figures, projections from the Technical Group on Population Projections, or administrative registers such as electoral rolls.
+The law answers that question quietly. Boundaries are drawn on the latest census published when it takes effect. It took effect on 12 December 2026, and the latest published census is that of 2011. Census 2027 counts most of the country between 25 January and 28 February 2027, against a reference date of 1 March 2027, and its results are not expected before late 2027.
 
-Each of those choices produces a different map, and each carries a different failure mode. The 2011 base is fifteen years stale and understates exactly the urban growth that most needs representation. Projections are defensible in aggregate and unreliable at the district level, which is the level at which boundaries are actually drawn. Electoral rolls measure enrolment, not population, and enrolment quality varies by state. Using them would reward states that manage their rolls best and penalise those with large young or migrant populations.
+Waiting was possible, and so were other bases. Each has its own failure mode. The 2011 count is fifteen years old and understates exactly the urban growth that most needs representation. Projections are defensible in aggregate and unreliable at the district level, which is the level at which boundaries are actually drawn. Electoral rolls measure enrolment, not population, and enrolment quality varies by state.
 
-None of these is disqualifying, but each choice helps some states and costs others. A government that wants the settlement to hold should state its choice, publish the data and defend it before the Commission begins work. Delimitation orders, once laid, cannot be challenged in court. The moment to contest them is now.
+None of these is disqualifying, but each choice helps some places and costs others. A government that wants the settlement to hold should say plainly why it chose 2011 over a wait of about a year, and publish the district data before the Commission begins work. The Commission’s orders, once published, cannot be challenged in court. The moment to contest the data is before that.
 
-## Seats will move towards states that people are leaving
+## Migrants will still be counted in one place and vote in another
 
-The seat table hides a second effect. Representation is being reallocated toward states with higher population growth. But a significant part of the working-age population of those states does not live there. Internal migration moves people from the states that gain seats to the states whose relative weight declines. And India registers voters where they are enrolled, not where they were born.
+The seat table hides a second effect. A significant part of the working-age population of the faster-growing states does not live there. Internal migration moves people to other states and to the cities, and India registers voters where they are enrolled, not where they were born.
 
-The result is a slow mismatch. Destination states carry the cost of serving migrants while their political weight falls. Origin states gain weight partly from people who no longer live there and cannot easily vote there. This is not an argument against delimitation. It is an argument for fixing migrant enrolment at the same time.
+The result is a slow mismatch. Destination cities carry the cost of serving migrants, while lines drawn on the 2011 count miss many of the people who have arrived since. Those who stay enrolled at home cannot easily vote there. This is not an argument against delimitation. It is an argument for fixing migrant enrolment at the same time.
 
 ## The women’s quota needs a pipeline of candidates, not only seats
 
-Reserving 272 of 850 seats is the most consequential representational change India has attempted since universal franchise. It is also an operational problem that has been treated as a drafting problem.
+Reserving a third of an enlarged House is the most consequential representational change India has attempted since universal franchise. It is also an operational problem that has been treated as a drafting problem.
 
-Three questions decide whether the quota produces durable political careers or a rotating carousel of one-term members. First, is reservation fixed for the life of a delimitation, or rotated each cycle? Rotation destroys incumbency, the most valuable asset a legislator builds. Evidence from panchayats suggests that it weakens the incentive to invest in a constituency. Second, how does the women’s quota interact with existing Scheduled Caste and Scheduled Tribe reservation within the same map? Third, what happens in the assemblies, where the same reservation applies to a far larger number of seats with far thinner candidate pipelines?
+Three questions decide whether the quota produces durable political careers or a rotating carousel of one-term members. First, how will reserved seats rotate? The Commission will decide. Rotation destroys incumbency, the most valuable asset a legislator builds. Evidence from panchayats suggests that it weakens the incentive to invest in a constituency. Second, how does the women’s quota interact with existing Scheduled Caste and Scheduled Tribe reservation within the same map? Third, what happens in the assemblies, where the same reservation applies to a far larger number of seats with far thinner candidate pipelines?
 
 Parties that treat this as a compliance exercise in 2029 will field placeholders. Parties that start recruiting now, and give two to three hundred women candidates funding and real work over a decade, could hold those seats for a generation. The pipeline takes longer to build than the law takes to pass.
 
 Figure 2
 
-A 55-year freeze, lifted in one motion
+The count rises. The shares stay frozen.
 
 Lok Sabha strength at each delimitation, and the gap since.
 
@@ -1571,59 +1575,59 @@ The data
 
 Census the current seat count still rests on:
 
-The count has been frozen since 1972, while the population has roughly tripled.
+Shares between states will rest on it until 2051.
 
 The departure
 
-What the Bill decouples from the 2027 count:
+What women’s reservation no longer waits for:
 
-Under Articles 82 and 170 delimitation follows a census. The Bill lets the Commission be set up before the count is available. That speeds up women’s reservation, but it changes what the Commission works from.
+Reservation starts with the first delimitation under the new law, which can use the 2011 count. That speeds it up, but it changes what the Commission works from.
 
 Unexamined
 
 Assembly constituencies to be redrawn on the same data at the same time:
 
-Article 170 governs state legislative assemblies. Almost the entire public debate has been about 543 versus 850. Almost none of it has been about this.
+Article 170 governs state legislative assemblies. Almost the entire public debate has been about the Lok Sabha. Almost none of it has been about this.
 
-Bars are drawn to the proposed upper bound of 848 seats. The assembly-level consequence is larger than the parliamentary one and has attracted a fraction of the scrutiny.
+Bars are drawn to 824 seats, the PRS estimate. The legal ceiling is 850. The assembly-level consequence is larger than the parliamentary one and has attracted a fraction of the scrutiny.
 
-Sources: Articles 82 and 170 of the Constitution; the three delimitations between 1951 and 1971 taking the House from 494 to 543 seats, frozen since 1972 on 1971 census data. The proposed upper bound is as published in the Bill and associated scenarios.
+Sources: Articles 82 and 170 of the Constitution; the three delimitations between 1951 and 1971 taking the House from 494 to 543 seats, frozen since 1972 on 1971 census data. The new total is PRS Legislative Research’s estimate under the 2026 law.
 
 ## What this means for companies
 
 - Track the assembly maps, not only the Lok Sabha count. State assemblies will be redrawn on the same data at the same time. Your plant, store or warehouse may sit in a different constituency, with a different legislator, afterwards.
 
-- Expect urban weight to be contested. The 2011 count understates urban growth. Which base is chosen will affect how much voice industrial and city districts have in state decisions.
+- Expect cities to argue that they are undercounted. The new lines will rest on the 2011 count, which understates urban growth. That will affect how much voice industrial and city districts have in state decisions.
 
-- Build relationships with institutions, not only with individuals. A new map and 272 reserved seats will bring many new representatives. Contacts that rest on one office holder will not survive the change.
+- Build relationships with institutions, not only with individuals. A larger House, a new map and a one-third quota for women will bring many new representatives. Contacts that rest on one office holder will not survive the change.
 
 ## The case against this view
 
 Three arguments cut against this view, and each has force.
 
-First, seat share may be the consequential question after all. Representation settlements do not fail because a population base was stale. They fail when a region withdraws consent from the result. A Commission that publishes an impeccable dataset and still leaves the southern states at roughly 24 per cent of the House has solved a technical problem and left the political one standing.
+First, seat share may be the consequential question after all. Representation settlements do not fail because a population base was stale. They fail when a region withdraws consent from the result. By freezing shares until 2051, the law keeps the consent of the states that would have lost weight and asks the faster-growing states to wait. On this view it solved the harder problem first.
 
-Second, setting up the Commission ahead of the census can be defended on the grounds set out here. If women’s reservation has to wait for the count, and results come no earlier than late 2027, then 272 reserved seats are deferred by a full electoral cycle. The government has traded data quality for speed of delivery, and speed of delivery is what this Review usually asks for.
+Second, working from the 2011 count can be defended on the grounds set out here. If women’s reservation had to wait for the 2027 results, which come no earlier than late 2027, the reserved seats could be deferred by a full electoral cycle. The government has traded data quality for speed of delivery, and speed of delivery is what this Review usually asks for.
 
 Third, putting the orders beyond challenge in court is what allows the exercise to finish. A simultaneous redraw of every parliamentary and assembly boundary, with a reservation laid over it, would attract enough challenges to stall the settlement well past the cycle it was designed for. Finality is a real cost to anyone aggrieved by a line on a map. It is also what turns a redraw into a completed exercise.
 
-None of this disturbs the central claim. The assembly redraw remains the least examined part of the exercise, and the population base remains unpublished. But the seat table is a legitimate argument, not only a loud one.
+None of this disturbs the central claim. The assembly redraw remains the least examined part of the exercise, and the boundaries will rest on an old count. But the seat table is a legitimate argument, not only a loud one.
 
 ## What we would do
 
-For a state government or a serious political organisation, the next eighteen months are the entire window. Five things are worth doing now.
+No Commission had been reported as set up by 26 December 2026. For a state government or a serious political organisation, the time before it publishes its drafts is the window. Five things are worth doing now.
 
-- Build your own map before the Commission builds it. Any state with competent statistical capacity can model its likely seat allocation and internal boundary redraw under each plausible population base. States that arrive at the Commission with published, defensible numbers will shape the draft. States that arrive with grievance will be answered with the Commission’s numbers.
+- Build your own map before the Commission builds it. Each state’s total is now known. Any state with competent statistical capacity can model its internal boundaries on the 2011 count and test them against later data. States that arrive at the Commission with published, defensible numbers will shape the draft. States that arrive with grievance will be answered with the Commission’s numbers.
 
-- Contest the data basis, not the outcome. The outcome follows arithmetically from the base. Argument about the base is technical, respectable, and effective; argument about the outcome after the base is settled is merely loud.
+- Show where the 2011 count misleads. Put later evidence on urban growth and migration before the Commission when it invites objections. Argument about the data is technical, respectable and effective. Argument about the outcome after the orders are final is merely loud.
 
 - Prepare the assembly case separately. The parliamentary map will absorb the national argument. The assembly redraw will decide a state’s own political geography, including urban and rural weight, district balance and the placement of reserved seats. Few people are watching it.
 
-- Audit your electoral rolls now. If enrolment data enters the process in any form, roll quality becomes seat count. This is unglamorous administrative work with a direct constitutional payoff.
+- Audit your electoral rolls now. New constituencies will need new rolls, and a voter missing today will be missing then. This is unglamorous administrative work, and it decides who can vote on the new map.
 
-- Start the candidate pipeline. Two hundred and seventy-two seats is not a quota to be filled at nomination. It is a decade-long recruitment problem, and the organisations that begin in 2026 will be the ones with credible names in 2029.
+- Start the candidate pipeline. A third of the House is not a quota to be filled at nomination. It is a decade-long recruitment problem, and the organisations that begin now will be the ones with credible names in 2029.
 
-India is about to redraw the map of its own representation for the first time in fifty-five years. The seat count is the headline. The base data, the assembly redraw, and the reservation design are the settlement. It would be costly to argue only about the headline until the settlement can no longer be changed.
+India is about to enlarge its Parliament for the first time in more than fifty years. The seat count is the headline. The base data, the assembly redraw, and the reservation design are the settlement. It would be costly to argue only about the headline until the settlement can no longer be changed.
 
 ---
 
@@ -2029,7 +2033,7 @@ In seven years to 2022, India’s flagship skilling programme, the Pradhan Mantr
 
 PMKVY did not fail for want of ambition or money. It was built to count certificates, and certificates it produced.
 
-Placement Stats of PMKVY 2015-2022 © The Pritiraj Review
+Placement Stats of PMKVY 2015-2022 © Pritiraj & Partners LLP
 
 ## Four findings
 
@@ -2231,7 +2235,7 @@ India’s greatest advantage is a young population, and it is also a deadline. T
 
 India today is young in an ageing world. Its median age is about 28, against 38 in China and 48 in Japan, and roughly two-thirds of its people are of working age. This is the celebrated demographic dividend, and it is real. But it is an opportunity with an expiry date, and most of our politics behaves as though it had none.
 
-India’s Demographic Clock © The Pritiraj Review
+India’s Demographic Clock © Pritiraj & Partners LLP
 
 ## Four findings
 
@@ -3081,7 +3085,7 @@ Published: 2026-04-09 · Topic: Political Economy
 
 Only 14 per cent of India’s small businesses have formal credit, and the gap is estimated at ₹25 to ₹30 lakh crore. Money is only part of the problem. The rules give many firms a good reason to stay small.
 
-Provenance: Published 9 April 2026; revised 29 August 2026 to add two figures, a fifth and sixth finding on the delayed-payment stock and the registered size distribution, and to remove a claim the essay’s own counter-case had weakened; edited 29 December 2026 for clarity and to add a section for companies. Credit gap estimates are Deloitte’s State of Financial Services in India (position as at March 2025) and a SIDBI study; they are modelled quantities and are reported as a range. Registration figures are the Ministry of MSME’s Udyam data on data.gov.in as at June 2026, alongside the Ministry’s Udyam Registration Portal and Udyam Assist Platform total to 28 February 2026 — the two counts differ and both are stated. Delayed-payment figures are from the Ministry of MSME Annual Report 2025-26 (position as at 31 December 2025) and the Economic Survey 2025-26. Bank credit access shares are from NITI Aayog with the Institute for Competitiveness, 2020 to 2024. Outstanding MSME credit is as stated by the Minister for MSME in the Rajya Sabha, August 2026. The MSME Development (Amendment) Bill, 2026 is described as passed by both Houses in August 2026; commencement depends on notification and had not been confirmed at the time of revision.
+Provenance: Published 9 April 2026; revised 29 August 2026 to add two figures, a fifth and sixth finding on the delayed-payment stock and the registered size distribution, and to remove a claim the essay’s own counter-case had weakened; edited 29 December 2026 for clarity and to add a section for companies. Credit gap estimates are Deloitte’s State of Financial Services in India (position as at March 2025) and a SIDBI study; they are modelled quantities and are reported as a range. Registration figures are the Ministry of MSME’s Udyam data on data.gov.in as at June 2026, alongside the Ministry’s Udyam Registration Portal and Udyam Assist Platform total to 28 February 2026 — the two counts differ and both are stated. Delayed-payment figures are from the Ministry of MSME Annual Report 2025-26 (position as at 31 December 2025) and the Economic Survey 2025-26. Bank credit access shares are from NITI Aayog with the Institute for Competitiveness, 2020 to 2024. Outstanding MSME credit is as stated by the Minister for MSME in the Rajya Sabha, August 2026. The MSME Development (Amendment) Bill, 2026 is described as passed by both Houses in August 2026; most of it was brought into force on 15 October 2026 and one section on 15 December, while sections 8 to 10 still had no date when this was updated on 30 December 2026.
 
 India has no shortage of entrepreneurs. It has a shortage of firms that grow. The credit data shows it, and the cause is not a lack of money in the economy.
 
@@ -3187,7 +3191,7 @@ One recommendation survives all three objections. A confirmed, dated public purc
 
 - Make registration pay. It should bring an immediate benefit, such as a credit line, a preference in procurement or a faster refund. Today it mainly brings a firm into the compliance system.
 
-- Treat a public purchase order as security for a loan. Government is the largest buyer from Indian MSMEs, and its late payments are one of the largest sources of their stress. The MSME Development (Amendment) Bill passed the Rajya Sabha on 3 August and the Lok Sabha on 7 August 2026. It requires central public sector enterprises to settle MSME invoices through the Trade Receivables Discounting System, and lets awards be recovered as arrears of land revenue. Those are the right two instruments. Neither works until the law is brought into force, and the department responsible should publish the date.
+- Treat a public purchase order as security for a loan. Government is the largest buyer from Indian MSMEs, and its late payments are one of the largest sources of their stress. The MSME Development (Amendment) Bill passed the Rajya Sabha on 3 August and the Lok Sabha on 7 August 2026. It requires central public sector enterprises to settle MSME invoices through the Trade Receivables Discounting System, and lets awards be recovered as arrears of land revenue. Those are the right two instruments, but only the first is in force. The rule on public sector invoices began on 15 October 2026. The sections on recovering awards have no start date, and the department responsible should publish one.
 
 - Publish late payments, buyer by buyer. The Ministry already holds the Samadhaan data: who was claimed against, for how much and how long the Council took. Publishing it by buyer, public and private, may do more than any interest penalty.
 
@@ -3563,7 +3567,7 @@ Tens of millions of Indians work in a state other than the one whose registers l
 
 - The vote is the entitlement that matters politically, and it is the least portable. A voter is enrolled at one address. A migrant who registers at destination is removed at origin; one who does not must travel, often across the country, at their own cost. Most do neither. So migrant workers carry little weight in either place. They are invisible at destination and absent at origin.
 
-- Destination states carry the cost and origin states hold the representation. A destination city funds the schooling, water, sanitation and health care of a population that does not appear in its own political arithmetic, while delimitation reallocates parliamentary weight toward the states those workers left. The incentive to serve migrants well is weak on both sides.
+- Destination states carry the cost and origin states hold the representation. A destination city funds the schooling, water, sanitation and health care of a population that does not appear in its own political arithmetic, while the new delimitation law draws boundaries on the 2011 count, before many of those workers had arrived. The incentive to serve migrants well is weak on both sides.
 
 ## Many migrants hold no card to carry
 
@@ -4169,7 +4173,7 @@ Published: 2026-02-12 · Topic: Institutions & Reform
 
 India’s last completed census was in 2011. The next counts its population against a reference date of 1 March 2027. In the sixteen years between, almost every major decision used the old number. The food security ceiling is still 81.35 crore, and estimates of who that leaves out differ by five crore people.
 
-Provenance: Published 12 February 2026; revised 28 August 2026 to record that Census 2027 has since been notified and begun. Census 2027 dates and design are from the Gazette of India notification of 16 June 2025, the Ministry of Home Affairs notification of 7 January 2026 issued under sections 3 and 17A of the Census Act, 1948, and the Registrar General’s statements of 2026; the self-enumeration uptake figure is as reported on 10 April 2026 and was current then only. Food security coverage is as set by section 9 of the National Food Security Act, 2013 on Census 2011. The three exclusion estimates are from the Union’s August 2023 affidavit to the Supreme Court and from published independent research; they answer different questions and are not reconciled here. Readers should note that results of the 2027 count were not expected before late 2027. Edited 29 December 2026 for clarity and to add a section for companies.
+Provenance: Published 12 February 2026; revised 28 August 2026 to record that Census 2027 has since been notified and begun. Census 2027 dates and design are from the Gazette of India notification of 16 June 2025, the Ministry of Home Affairs notification of 7 January 2026 issued under sections 3 and 17A of the Census Act, 1948, and the Registrar General’s statements of 2026; the self-enumeration uptake figure is as reported on 10 April 2026 and was current then only. Food security coverage is as set by section 9 of the National Food Security Act, 2013 on Census 2011. The three exclusion estimates are from the Union’s August 2023 affidavit to the Supreme Court and from published independent research; they answer different questions and are not reconciled here. Readers should note that results of the 2027 count were not expected before late 2027. Edited 29 December 2026 for clarity and to add a section for companies. Updated 30 December 2026 for the enumeration dates and the delimitation law.
 
 India’s last completed census was in 2011. Phase I of the next began on 1 April 2026, and the population will be counted against a reference date of 1 March 2027. That is sixteen years after the last count, and almost every major decision of the period used the old number. The food security ceiling is still 81.35 crore. Estimates of how many people that leaves out differ by five crore, and no official figure exists.
 
@@ -4179,15 +4183,15 @@ The count has now started, and that is good news. This essay is about the sixtee
 
 ## Six findings
 
-- The count has begun, on a published timetable. The intent to conduct Census 2027 was notified in the Gazette of India on 16 June 2025. On 7 January 2026 the Ministry of Home Affairs notified Phase I, the house listing and housing census, under sections 3 and 17A of the Census Act, 1948. It replaced the 2020 notification for the postponed round. House listing runs between 1 April and 30 September 2026. Each state takes a 30-day window, with a 15-day self-enumeration option before it. This is the sixteenth census in the series, the eighth since independence and the first conducted digitally. By 10 April 2026, over 5.72 lakh households had used self-enumeration across eleven states and union territories, the Registrar General reported.
+- The count has begun, on a published timetable. The intent to conduct Census 2027 was notified in the Gazette of India on 16 June 2025. On 7 January 2026 the Ministry of Home Affairs notified Phase I, the house listing and housing census, under sections 3 and 17A of the Census Act, 1948. It replaced the 2020 notification for the postponed round. House listing ran between 1 April and 30 September 2026. Each state took a 30-day window, with a 15-day self-enumeration option before it. This is the sixteenth census in the series, the eighth since independence and the first conducted digitally. By 10 April 2026, over 5.72 lakh households had used self-enumeration across eleven states and union territories, the Registrar General reported.
 
-- The gap will be sixteen years, and decisions did not wait. Population enumeration is scheduled for February 2027 against a reference date of 1 March 2027. India kept a ten-year interval without a break from 1881 through 2011. This time, entitlement ceilings and per-capita comparisons for the whole period were computed on 2011.
+- The gap will be sixteen years, and decisions did not wait. Population enumeration runs from 25 January to 28 February 2027 in most of the country, against a reference date of 1 March 2027. India kept a ten-year interval without a break from 1881 through 2011. This time, entitlement ceilings and per-capita comparisons for the whole period were computed on 2011.
 
 - Entitlement lists remain capped on 2011 numbers, and nobody agrees how many people that excludes. The National Food Security Act, 2013 fixes coverage at 75 per cent of the rural and 50 per cent of the urban population, from the last published census. That gives a national ceiling of 81.35 crore. The economists Jean Drèze and Reetika Khera put the number left out at roughly ten crore. Other independent researchers put it nearer thirteen. The Union’s affidavit to the Supreme Court in August 2023, which matched e-Shram registrations against distribution records, identified approximately eight crore people without a ration card. No official figure exists.
 
-- Census 2027 is the trigger for delimitation, so its accuracy matters more. Lok Sabha seats still rest on the 1971 census. The Eighty-fourth Amendment extended the freeze until after the first census taken after 2026, and a count with a reference date of 1 March 2027 is that census. The same exercise will become the constitutional basis for redistributing seats between states.
+- Census 2027 will not decide the next set of seats. Shares of the Lok Sabha still rest on the 1971 census. The One Hundred and Seventh Amendment, in force since 12 December 2026, freezes them until 2051, adds 50 per cent to every state’s seats, and lets the new boundaries be drawn on the latest published census, which is that of 2011. The late census has cost the new map its best data.
 
-- The count does not happen at a single moment. The reference date is 1 March 2027 for most of the country and 1 October 2026 for snow-bound regions: Ladakh, parts of Jammu and Kashmir, Himachal Pradesh and Uttarakhand. This is a long-standing necessity. It means those populations are counted five months before the rest, and any comparison should say so.
+- The count does not happen at a single moment. The reference date is 1 March 2027 for most of the country. It is 1 October 2026 for snow-bound regions: Ladakh, parts of Jammu and Kashmir, Himachal Pradesh and Uttarakhand. It is 5 January 2027 for Uttar Pradesh, Punjab, Goa and the rest of Uttarakhand, where enumeration began on 1 December. Manipur is outside the schedule for now. Any comparison between states should say so.
 
 - Projections filled the gap, and every other survey aged with the old count. The Technical Group on Population Projections produces the estimates most official documents now rely on. Projections are sound in total and unreliable for a district, which is where schools are sited, health centres staffed and constituencies drawn. The census is also the list from which the Periodic Labour Force Survey, the National Family Health Survey and consumption surveys draw their samples. A list sixteen years old under-represents what changed most: new urban settlements, growth at the edge of cities and districts dense with migrants.
 
@@ -4199,7 +4203,7 @@ India used to count itself every ten years
 
 Interval between successive completed population counts. The last bar is not yet closed.
 
-The 2021 round was never conducted. Phase I of Census 2027, the house listing, began on 1 April 2026. Population enumeration is scheduled for February 2027 against a reference date of 1 March 2027. Results are not expected before late 2027 at the earliest.
+The 2021 round was never conducted. Phase I of Census 2027, the house listing, began on 1 April 2026. Population enumeration runs from 25 January to 28 February 2027 in most of the country. Results are not expected before late 2027 at the earliest.
 
 Sources: Census of India, completed rounds to 2011. Census 2027 dates are from the Ministry of Home Affairs gazette notification of 7 January 2026 issued under sections 3 and 17A of the Census Act, 1948, and the Registrar General’s press conference of 2026. The intent to conduct the count was notified in the Gazette of India on 16 June 2025.
 
@@ -4255,7 +4259,7 @@ Third, removing the cap is not free. Coverage as a share of a projected populati
 
 - Publish release dates for the census results, and report against them monthly. Phase I dates are notified. Processing and release dates for each table are not. The numbers could still arrive late with nobody answerable for it.
 
-- State the rules for delimitation before the count is known. If Census 2027 will redistribute seats, the method should be settled and published while the result is still unknown. Deciding it afterwards invites every state to fight the method.
+- Test the new boundaries against the new count. The law lets constituencies be drawn on 2011 figures. When the 2027 results are out, publish how far each constituency’s real population differs from the figure used to draw it.
 
 - Release detailed data on a fixed calendar, and fund the state statistical offices. Most states run a Directorate of Economics and Statistics at a fraction of sanctioned strength, and national statistics are assembled from their work. Independence in statistics is cheap to grant and expensive to rebuild.
 
@@ -4371,7 +4375,7 @@ Published: 2026-02-01 · Topic: Institutions & Reform
 
 India took 64.2 crore people through a polling booth in six weeks in 2024, with 39 repolls. The machine that collects the vote is superb. The institutions around it have not been rebuilt in decades: the electoral roll, the seat map and the rules on political finance.
 
-Provenance: Published 1 February 2026; revised 28 August 2026 to argue from attributed figures throughout. Turnout and deployment figures are from the Election Commission’s statements of 3 June 2024 and its published dataset of December 2024, which differ on the participation total (64.2 crore against 64.64 crore); both are stated. Bihar revision figures are from Commission press notes and statements between June and October 2025, and deletion-reason counts from Bihar Chief Electoral Officer records cited in Supreme Court proceedings; the two summary totals in circulation, 47 lakh net and 69 lakh gross, describe different quantities. Electoral bond values are as furnished by the State Bank of India to the Court in March 2024. The Joint Committee timeline runs to 28 August 2026, at which date no report had been presented. Revised 24 November 2026 to state the electoral-roll findings as a reform agenda. Edited 29 December 2026 for clarity and to add a section for companies.
+Provenance: Published 1 February 2026; revised 28 August 2026 to argue from attributed figures throughout. Turnout and deployment figures are from the Election Commission’s statements of 3 June 2024 and its published dataset of December 2024, which differ on the participation total (64.2 crore against 64.64 crore); both are stated. Bihar revision figures are from Commission press notes and statements between June and October 2025, and deletion-reason counts from Bihar Chief Electoral Officer records cited in Supreme Court proceedings; the two summary totals in circulation, 47 lakh net and 69 lakh gross, describe different quantities. Electoral bond values are as furnished by the State Bank of India to the Court in March 2024. The Joint Committee timeline runs to 28 August 2026, at which date no report had been presented. Revised 24 November 2026 to state the electoral-roll findings as a reform agenda. Edited 29 December 2026 for clarity and to add a section for companies. Updated 30 December 2026 for the delimitation law and the committee’s new deadline; Figure 2 still runs to 28 August 2026.
 
 India took 64.2 crore people through a polling booth in six weeks in 2024, with 39 repolls against 540 five years earlier. Few administrative acts anywhere match it. The next test is the register itself. Revisions of the electoral roll now need a published record that adds up, so that the roll commands the trust the poll already has.
 
@@ -4385,7 +4389,7 @@ In the summer of 2024 the Election Commission of India conducted one of the larg
 
 - A revision is only as trusted as its published ledger. On 14 August 2025 a Supreme Court bench of Justices Surya Kant and Joymalya Bagchi directed the Commission to publish district-wise lists of excluded electors on official websites by 19 August and to publicise their availability. Of 366,742 names deleted from the draft roll, Bihar Chief Electoral Officer records cited in those proceedings account for 62,441 as deceased, 212,999 as having shifted and 81,334 as duplicates. That leaves 9,968 removed with none of those reasons recorded. It is a small share of the total, but a standard published format would answer the question before anyone has to ask it.
 
-- Representation has been frozen for half a century. The Lok Sabha has stood at 543 seats on the delimitation that followed the 1971 census. The Forty-second Amendment froze allocation in 1976; the Eighty-fourth Amendment of 2001 extended the freeze until after the first census taken after 2026. India therefore elects a house whose composition reflects a population distribution more than fifty years old, while the population has roughly doubled and redistributed itself sharply between states.
+- Representation has been frozen for half a century. The Lok Sabha has stood at 543 seats on the delimitation that followed the 1971 census. The Forty-second Amendment froze allocation in 1976; the Eighty-fourth Amendment of 2001 extended the freeze until after the first census taken after 2026. The One Hundred and Seventh Amendment, in force since 12 December 2026, adds 50 per cent to every state’s seats but freezes the shares until 2051. India therefore elects a house whose composition reflects a population distribution more than fifty years old, while the population has roughly doubled and redistributed itself sharply between states.
 
 - The financing instrument was struck down and not replaced. A five-judge bench of the Supreme Court struck down the electoral bonds scheme on 15 February 2024, holding that anonymous corporate funding violated the voter’s right to information under Article 19(1)(a). The State Bank of India had issued bonds worth ₹16,518 crore across 30 tranches since 2018, and told the Court that 22,217 bonds were purchased and 22,030 redeemed between 1 April 2019 and 15 February 2024. Two and a half years on, no law on disclosure has replaced it.
 
@@ -4431,9 +4435,9 @@ Report not yet presented.
 
 Sources: Lok Sabha proceedings, December 2024 and the extension motions of August 2025, December 2025 and March 2026. Over the same period no comparable legislative process was initiated on roll revision or on party finance.
 
-The most advanced electoral reform in the country is an argument about when elections are held. The high-level committee chaired by former President Ram Nath Kovind reported in March 2024, having consulted 47 parties of which 32 supported simultaneous polls. The Bill followed in December 2024 and went to a Joint Committee whose tenure has since been extended three times without a report. The Commission has estimated a requirement of roughly 30 lakh integrated voting units.
+The most advanced electoral reform in the country is an argument about when elections are held. The high-level committee chaired by former President Ram Nath Kovind reported in March 2024, having consulted 47 parties of which 32 supported simultaneous polls. The Bill followed in December 2024 and went to a Joint Committee whose tenure has been extended repeatedly without a report. On 28 December 2026 it was extended again, to the last day of the Budget session of 2027. The Commission has estimated a requirement of roughly 30 lakh integrated voting units.
 
-There are respectable arguments for the change: cost, administrative disruption, and the effect of a permanent campaign on hard decisions. But twenty months of parliamentary process have gone into how often elections are held. Over the same period the register lost 47 lakh names in one state, the financing rules struck down in February 2024 were not replaced, and the freeze on representation moved towards its end with no settled successor. The reform that gets attention is the one that asks politicians to give up the least.
+There are respectable arguments for the change: cost, administrative disruption, and the effect of a permanent campaign on hard decisions. But two years of parliamentary process have gone into how often elections are held. Over the same period the register lost 47 lakh names in one state, the financing rules struck down in February 2024 were not replaced, and the freeze on each state’s share of seats was extended by another quarter of a century. The reform that gets attention is the one that asks politicians to give up the least.
 
 ## What this means for companies
 
