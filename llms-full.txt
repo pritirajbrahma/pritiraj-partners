@@ -15,11 +15,11 @@ Published: 2026-12-24 · Topic: Governance & Delivery
 
 Parliament has moved the end date of Delhi’s shield for unauthorised colonies to December 2030. It is the eleventh end date for a protection first granted for one year in 2006. About 45 lakh residents are shielded from demolition, but only about 40,000 ownership papers had been issued by March 2026. The stopgap works. That is why nothing replaces it.
 
-Provenance: Published 24 December 2026. The National Capital Territory of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026 was passed by the Rajya Sabha on 22 December and the Lok Sabha on 23 December, and takes effect once it is assented to and notified. Its contents are from published summaries by SCC Online and Zeus Law Associates. The shield covers several categories, including slum clusters, farmhouses and rural godowns; the 1,511 colonies are the subset listed for regularisation. The resident count of 45 lakh was cited with the government’s April 2026 statement; the DDA’s scheme page says about 40 lakh. Two colony counts appear because the sources count different things: 1,731 is the number covered by PM-UDAY, and 1,799 is the Economic Survey’s count for the city, as reported by The Tribune. ThePrint reported in January 2025 that more than 65 colonies classed as affluent were outside the scheme, which would account for most of the gap; we found no official reconciliation. Pace and per-household figures are this Review’s arithmetic. Edited 29 December 2026 for clarity and to add a section for companies.
+Provenance: Published 24 December 2026. The National Capital Territory of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026 was passed by the Rajya Sabha on 22 December and the Lok Sabha on 23 December, and received the President&rsquo;s assent on 26 December. Updated 29 December 2026 to record the assent. Its contents are from published summaries by SCC Online and Zeus Law Associates. The shield covers several categories, including slum clusters, farmhouses and rural godowns; the 1,511 colonies are the subset listed for regularisation. The resident count of 45 lakh was cited with the government’s April 2026 statement; the DDA’s scheme page says about 40 lakh. Two colony counts appear because the sources count different things: 1,731 is the number covered by PM-UDAY, and 1,799 is the Economic Survey’s count for the city, as reported by The Tribune. ThePrint reported in January 2025 that more than 65 colonies classed as affluent were outside the scheme, which would account for most of the gap; we found no official reconciliation. Pace and per-household figures are this Review’s arithmetic. Edited 29 December 2026 for clarity and to add a section for companies.
 
 A protection that never has to report progress removes the pressure to make any.
 
-On 23 December the Lok Sabha passed a Bill that the Rajya Sabha had passed a day earlier. Its main effect is simple. A law due to lapse on 31 December 2026 will now run to 31 December 2030. The law shields Delhi’s unauthorised colonies, slum clusters and several other kinds of irregular building from demolition and sealing while the government decides what to do about them.
+On 23 December the Lok Sabha passed a Bill that the Rajya Sabha had passed a day earlier. Its main effect is simple. A law due to lapse on 31 December 2026 will now run to 31 December 2030. The President gave assent on 26 December. The law shields Delhi’s unauthorised colonies, slum clusters and several other kinds of irregular building from demolition and sealing while the government decides what to do about them.
 
 The current Act dates from 2011. The idea dates from 19 May 2006, when Parliament gave the same protection for one year. By the end of 2030 that year will have lasted more than twenty-four. About 45 lakh people live in these colonies, and nobody should want bulldozers there. The question is what a city pays when it neither accepts a settlement nor refuses it, and who is sent the bill.
 
@@ -41,7 +41,7 @@ Figure 1
 
 Eleven end dates for one temporary law
 
-Years of protection from 19 May 2006 to the end date Parliament set each time. The gold bar is the extension passed this week.
+Years of protection from 19 May 2006 to the end date Parliament set each time. The gold bar is the extension passed in December 2026.
 
 Longer than the plan it was waiting for. Master Plan 2021 was notified in February 2007 and replaced in August 2026. The stopgap that was meant to bridge to a settled plan has already outlived it.
 
@@ -109,7 +109,7 @@ Sources: PRS Legislative Research on the 2011 and 2021 Bills; Municipal Corporat
 
 ## The case against this view
 
-The strongest defence of the shield is that the alternative is worse. These colonies exist because planned Delhi did not build enough homes that working families could afford. To let the law lapse would put lakhs of homes at risk for a failure of supply that was not theirs. Support for the Bill this week crossed party lines, although members also asked why the answer is always a new date and never a permanent one. Regularisation is also slow for real causes: overlapping agencies, missing layouts, and land in the Ridge or on the Yamuna floodplain that cannot safely be regularised at all.
+The strongest defence of the shield is that the alternative is worse. These colonies exist because planned Delhi did not build enough homes that working families could afford. To let the law lapse would put lakhs of homes at risk for a failure of supply that was not theirs. Support for the Bill in Parliament crossed party lines, although members also asked why the answer is always a new date and never a permanent one. Regularisation is also slow for real causes: overlapping agencies, missing layouts, and land in the Ridge or on the Yamuna floodplain that cannot safely be regularised at all.
 
 All of that supports an extension. None of it supports an extension without conditions. A protection that never has to report progress removes the pressure to make any. The people it shelters are the ones left waiting.
 
@@ -135,13 +135,13 @@ URL: https://www.pritirajbrahma.in/review/gst-arrest-power-amendment-bill-2026-t
 Author: Pritiraj Brahma
 Published: 2026-12-24 · Topic: State Capacity
 
-A Bill before Parliament would end the power of GST officers to arrest and lift the threshold for prosecution to ₹5 crore. Between 2017 and 2024, 86 per cent of GST arrests were made in fake-credit cases, where only 9 per cent of the money was recovered. The handcuffs were not protecting the revenue. The question is what will.
+A Bill passed by Parliament on 28 December would end the power of GST officers to arrest and lift the threshold for prosecution to ₹5 crore. Between 2017 and 2024, 86 per cent of GST arrests were made in fake-credit cases, where only 9 per cent of the money was recovered. The handcuffs were not protecting the revenue. The question is what will.
 
-Provenance: Published 24 December 2026. Updated the same day, after the Lok Sabha passed the Bill; it still needs the Rajya Sabha and assent, and is not yet law. Its provisions are taken from published summaries of Bill No. 163 of 2026, not from the gazetted text; the existing law is from the CBIC’s text of the Act. Case, recovery and arrest data to March 2024 are from the table the Revenue filed in the Supreme Court; later years are from a written reply in the Rajya Sabha as reported by Juris Hour. Both cover central GST formations only. Detected amounts are officers’ estimates and not confirmed demands. Shares and rates are this Review’s arithmetic. Edited 29 December 2026 for clarity and to add a section for companies.
+Provenance: Published 24 December 2026. Updated 29 December 2026, after Parliament cleared the Bill; no report of the President’s assent had been found by then. Its provisions are taken from published summaries of Bill No. 163 of 2026, not from the gazetted text; the existing law is from the CBIC’s text of the Act. Case, recovery and arrest data to March 2024 are from the table the Revenue filed in the Supreme Court; later years are from a written reply in the Rajya Sabha as reported by Juris Hour. Both cover central GST formations only. Detected amounts are officers’ estimates and not confirmed demands. Shares and rates are this Review’s arithmetic. Edited 29 December 2026 for clarity and to add a section for companies.
 
 A tax system can afford to put away the handcuffs when cheating is hard to start and quick to spot.
 
-For nine years the officers who collect GST have also been able to arrest those they suspect of evading it. The government now proposes to give that power up. The Central Goods and Services Tax (Amendment) Bill, 2026, introduced on 21 December, omits section 69 of the Act altogether. “Arrest powers should not remain with GST officials,” the Finance Minister told the Lok Sabha on 23 December, “because their duty is to raise revenue.”
+For nine years the officers who collect GST have also been able to arrest those they suspect of evading it. Parliament has now voted to give that power up. The Central Goods and Services Tax (Amendment) Bill, 2026, introduced on 21 December, omits section 69 of the Act altogether. “Arrest powers should not remain with GST officials,” the Finance Minister told the Lok Sabha on 23 December, “because their duty is to raise revenue.”
 
 The obvious worry is that compliance will slacken once the threat goes. The government’s own numbers suggest a different worry. The threat was rarely used, was used mostly where the money had already gone, and did little to bring it back. Taking it away costs less than it seems. It also fixes less than it seems.
 
@@ -199,9 +199,9 @@ What the Bill would change, and what it would leave alone
 
 The Central GST Act as it stands, against the Central Goods and Services Tax (Amendment) Bill, 2026.
 
-Sources: Central Goods and Services Tax Act, 2017, sections 54, 69 and 132 (CBIC text); published summaries of Bill No. 163 of 2026 by Business Standard, LiveLaw and A2Z Taxcorp. The Lok Sabha passed the Bill on 24 December 2026; it is not yet law.
+Sources: Central Goods and Services Tax Act, 2017, sections 54, 69 and 132 (CBIC text); published summaries of Bill No. 163 of 2026 by Business Standard, LiveLaw and A2Z Taxcorp. Parliament cleared the Bill on 28 December 2026; it was awaiting the President’s assent on 29 December.
 
-Three limits deserve as much attention as the headline. First, this is not yet law. The Lok Sabha passed the Bill on 24 December, but it still needs the Rajya Sabha and the President’s assent, and most of it would take effect on 1 April 2027. Second, the Central Act binds central officers. Each State has its own GST Act, and until those are amended a State officer’s power is a matter for the State. Third, ordinary criminal law remains. A fake invoice can also be a forgery or a fraud, and the police do not need section 69 to say so.
+Three limits deserve as much attention as the headline. First, the change has not started. The Lok Sabha passed the Bill on 24 December and the Rajya Sabha cleared it on 28 December. It now needs the President’s assent, and its changes to the Central Act would take effect on 1 April 2027. Second, the Central Act binds central officers. Each State has its own GST Act, and until those are amended a State officer’s power is a matter for the State. Third, ordinary criminal law remains. A fake invoice can also be a forgery or a fraud, and the police do not need section 69 to say so.
 
 The promise on refunds needs the same care. In October the Finance Minister said 90 per cent of refunds would be issued within three working days. The Council’s written recommendations contain no such figure. They cut the time to acknowledge a claim from 15 days to 10. The published summaries of the Bill keep the outer limit of 60 days for a final order. The three-day promise may arrive through the rules. Until it does, it is an intention and not a right.
 
@@ -211,7 +211,7 @@ If arrest did not protect the revenue, what does? The best evidence is at the po
 
 ## What this means for companies
 
-- Do not plan as if the risk has gone. The Bill still needs the Rajya Sabha and the President’s assent, and most of it would take effect on 1 April 2027. Prosecution would survive above ₹5 crore.
+- Do not plan as if the risk has gone. The Bill has cleared Parliament but still needs the President’s assent, and its changes to the Central Act would take effect on 1 April 2027. Prosecution would survive above ₹5 crore.
 
 - Look at each State separately. The Central Act binds central officers. Until a State amends its own GST Act, its officers’ powers are a matter for that State.
 
