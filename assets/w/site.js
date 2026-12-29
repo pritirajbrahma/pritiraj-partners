@@ -50,7 +50,7 @@ function ways(s,L,m){
 var b=$('brq');
 if(b)b.addEventListener('submit',function(e){
  e.preventDefault();var L=[];
- ['fn','fe','fo','fs','fd'].forEach(function(i){var x=$(i);if(!x)return;var v=x.value.trim();if(v)L.push(x.closest('.fld').querySelector('span').textContent+': '+v)});
+ ['fn','fe','fo','fs','fd'].forEach(function(i){var x=$(i);if(!x)return;var v=x.value.trim();if(v)L.push(x.closest('.fld').querySelector('span').firstChild.textContent.trim()+': '+v)});
  mail('Pritiraj & Partners | State brief request | '+[$('fs').value.trim(),$('fo').value.trim()].filter(Boolean).join(' | '),L,'brief',[$('fs').value.trim(),$('fo').value.trim()].filter(Boolean).join(' | '));
 });
 /* the enquiry form goes to the company inbox, or to the visitor's own email when that cannot be reached */
@@ -62,7 +62,7 @@ if(f){
   e.preventDefault();
   var org=$('fo').value.trim(),k=[0,1,2].filter(function(i){return $('ty'+i).checked})[0]||0,L=[];
   /* only the questions shown for the chosen enquiry type go into the message */
-  ['fn','fe','fo','fr'+k,'fd'].forEach(function(i){var x=$(i);if(!x)return;var v=x.options?(x.value===''?'':x.options[x.selectedIndex].text):x.value.trim(),l=x.closest('.fld');if(v)L.push((l.querySelector('span[data-g="'+k+'"]')||l.querySelector('span')).textContent+': '+v)});
+  ['fn','fe','fo','fr'+k,'fd'].forEach(function(i){var x=$(i);if(!x)return;var v=x.options?(x.value===''?'':x.options[x.selectedIndex].text):x.value.trim(),l=x.closest('.fld');if(v)L.push((l.querySelector('span[data-g="'+k+'"]')||l.querySelector('span')).firstChild.textContent.trim()+': '+v)});
   var s=['Pritiraj & Partners | Advice enquiry','East & Ember | Investor enquiry','Enquiry | www.pritirajbrahma.in'][k]+(org?' | '+org:'');
   mail(s,L,['advice','investor','other'][k],org);
  });
