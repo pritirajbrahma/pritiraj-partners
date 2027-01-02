@@ -56,15 +56,15 @@ if(b)b.addEventListener('submit',function(e){
 /* the enquiry form goes to the company inbox, or to the visitor's own email when that cannot be reached */
 var f=$('enq');
 if(f){
- var pre=function(){if(location.hash==='#investor')$('ty1').checked=true;if(location.hash==='#other')$('ty2').checked=true};
+ var pre=function(){if(location.hash==='#other')$('ty2').checked=true};
  pre();addEventListener('hashchange',pre);
  f.addEventListener('submit',function(e){
   e.preventDefault();
-  var org=$('fo').value.trim(),k=[0,1,2].filter(function(i){return $('ty'+i).checked})[0]||0,L=[];
+  var org=$('fo').value.trim(),k=$('ty2').checked?2:0,L=[];
   /* only the questions shown for the chosen enquiry type go into the message */
   ['fn','fe','fo','fr'+k,'fd'].forEach(function(i){var x=$(i);if(!x)return;var v=x.options?(x.value===''?'':x.options[x.selectedIndex].text):x.value.trim(),l=x.closest('.fld');if(v)L.push((l.querySelector('span[data-g="'+k+'"]')||l.querySelector('span')).firstChild.textContent.trim()+': '+v)});
-  var s=['Pritiraj & Partners | Advice enquiry','East & Ember | Investor enquiry','Enquiry | www.pritirajbrahma.in'][k]+(org?' | '+org:'');
-  mail(s,L,['advice','investor','other'][k],org);
+  var s=(k?'Enquiry | www.pritirajbrahma.in':'Pritiraj & Partners | Advice enquiry')+(org?' | '+org:'');
+  mail(s,L,k?'other':'advice',org);
  });
 }
 /* a picture that cannot load leaves its caption, not an empty frame */

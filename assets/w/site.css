@@ -144,7 +144,7 @@ th:first-child,td:first-child{text-align:start;padding-inline-start:0}td:nth-chi
 .src{font-size:16px;margin-top:18px}
 /* contact */
 .cg{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(32px,6vw,96px)}
-.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--night);margin:0 0 28px;padding:0}
+.seg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid var(--night);margin:0 0 28px;padding:0}
 .seg label{position:relative;text-align:center}.seg input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
 .seg span{display:grid;place-items:center;min-height:52px;padding:6px;line-height:1.25}.seg label+label span{border-inline-start:1px solid var(--night)}
 .seg input:checked+span{background:var(--night);color:var(--ivory)}.seg input:focus-visible+span{outline:3px solid var(--fire);outline-offset:2px}
@@ -359,8 +359,8 @@ a:hover>.im img{transform:scale(1.045)}a:hover .ar{transform:translateX(5px)}[di
 /* the Last Mile Index sample */
 .doc .prov,.doc .srcs{font-size:16px;text-align:start}.doc .srcs p,.doc .srcs li{font-size:16px;text-align:start;margin-top:8px}.doc blockquote{border-inline-start:3px solid var(--gold);padding-inline-start:22px}.doc blockquote p{font:400 clamp(20px,1.8vw,25px)/1.4 var(--serif);text-align:start}
 .doc .gap,.doc div.band{background:var(--ivory);padding:clamp(20px,3vw,36px);margin-top:34px}.doc .gap .k,.doc div.band .k{font-size:15px;color:var(--earth);font-weight:600}.doc .gap h3{margin-top:6px}.doc .gap p+h3+p{margin-top:12px}.doc div.band ol{list-style:decimal;padding-inline-start:1.3em}.doc div.band li,.doc .srcs li{margin-top:12px}.doc .srcs ul{list-style:disc;padding-inline-start:1.3em}
-/* Mandate, Investor and Other each show their own questions */
-#enq:has(#ty0:checked) [data-g]:not([data-g="0"]),#enq:has(#ty1:checked) [data-g]:not([data-g="1"]),#enq:has(#ty2:checked) [data-g]:not([data-g="2"]){display:none}
+/* Advice and Other each show their own questions */
+#enq:has(#ty0:checked) [data-g]:not([data-g="0"]),#enq:has(#ty2:checked) [data-g]:not([data-g="2"]){display:none}
 
 /* Photo alignment: the About, Writing, Contact and firm openings share one split and one height */
 @media(min-width:821px){.ih .im{position:relative;min-height:min(46vw,760px)}.ih .im img{position:absolute;inset:0}
