@@ -359,8 +359,8 @@ a:hover>.im img{transform:scale(1.045)}a:hover .ar{transform:translateX(5px)}[di
 /* the Last Mile Index sample */
 .doc .prov,.doc .srcs{font-size:16px;text-align:start}.doc .srcs p,.doc .srcs li{font-size:16px;text-align:start;margin-top:8px}.doc blockquote{border-inline-start:3px solid var(--gold);padding-inline-start:22px}.doc blockquote p{font:400 clamp(20px,1.8vw,25px)/1.4 var(--serif);text-align:start}
 .doc .gap,.doc div.band{background:var(--ivory);padding:clamp(20px,3vw,36px);margin-top:34px}.doc .gap .k,.doc div.band .k{font-size:15px;color:var(--earth);font-weight:600}.doc .gap h3{margin-top:6px}.doc .gap p+h3+p{margin-top:12px}.doc div.band ol{list-style:decimal;padding-inline-start:1.3em}.doc div.band li,.doc .srcs li{margin-top:12px}.doc .srcs ul{list-style:disc;padding-inline-start:1.3em}
-/* Mandate, Investor and Other each show their own questions */
-#enq:has(#ty0:checked) [data-g]:not([data-g="0"]),#enq:has(#ty1:checked) [data-g]:not([data-g="1"]),#enq:has(#ty2:checked) [data-g]:not([data-g="2"]){display:none}
+/* Advice and Other each show their own questions */
+#enq:has(#ty0:checked) [data-g]:not([data-g="0"]),#enq:has(#ty2:checked) [data-g]:not([data-g="2"]){display:none}
 
 /* Photo alignment: the About, Writing, Contact and firm openings share one split and one height */
 @media(min-width:821px){.ih .im{position:relative;min-height:min(46vw,760px)}.ih .im img{position:absolute;inset:0}
